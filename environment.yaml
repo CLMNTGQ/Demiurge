@@ -1,0 +1,107 @@
+status: "proposition de développement v0.1, aucune préinscription"
+date: "2026-12-21"
+references:
+  physical_jepa: "https://github.com/CLMNTGQ/Physical-JEPA/tree/f0beef4bfb9c77354e22e642ba87cbbb131c1405"
+  probe_or_step: "https://github.com/CLMNTGQ/probe-or-step/tree/1ede4a77e0801ad70da5bab1c643a582630af1ee"
+units: {length: m, time: s, force: N, mass: kg, angles: rad}
+robot:
+  name: MicroDuck
+  mass_without_payload: 0.820658
+  payload_kg: [0.015, 0.0675, 0.120]
+  payload_location: "centre de masse du tronc, sphère de rayon 0.02 m"
+  policy: velstand_v10
+  actuators: BAM
+  policy_hz: 50
+  motor_hz: 200
+  sensors_hz: 50
+  sensor_channels: {gyro: 3, accelerometer: 3, relative_joint_positions: 14}
+  crossing_start: "après stabilisation sur le sol rigide, bord avant du pied le plus avancé à 30 mm de la jonction"
+  forbid_target_contact_at_reset: true
+simulation:
+  mujoco: "3.10.0"
+  integrator_plate_bench: implicitfast
+  gravity_m_s2: 9.81
+  candidate_dt_s: 0.0025
+  sensitivity_dt_s: [0.005, 0.0025, 0.00125]
+  start_surface_z_m: 0.0
+  contact_fixed: {solref: [0.02, 1.0], friction: [1.0, 0.005, 0.0001], priority: 2}
+  initial_slide_state: {z: 0.0, v: 0.0, r: 0.0}
+plate:
+  body: "plaque rigide guidée verticalement, poids propre compensé"
+  size_m: [1.2, 1.2, 0.025]
+  mass: 0.300
+  axis: [0, 0, -1]
+  stroke_m: [-0.002, 0.020]
+  limit_solref: [0.010, 1.0]
+  k_relaxed_N_m: 1100
+  k_maxwell_N_m: 900
+  damping_Ns_m: 16
+  k_extra_N_m: 2500
+  gap_m: [0.0076, 0.0079, 0.0082]
+  relaxation_s: [0.08, 0.80]
+  gap_disabled_case: true
+  no_memory_stiffness_N_m: [1100, 2000]
+  state_update: "force au début du sous-pas, puis mise à jour exponentielle de r à partir du milieu des deux positions"
+bench:
+  step_duration_s: 0.60
+  total_duration_s: 1.60
+  control_displacement_m: 0.005
+  sample_times_s: [0.20, 0.60, 0.80, 1.00, 1.60]
+  twin_preparation: {tau_s: 0.80, indentation_m: 0.005, duration_s: 0.40, rest_s: [0.10, 1.00]}
+  twin_scope: "calcul analytique sous verrou idéal, vérification à part"
+study_01:
+  trajectories_per_context: 18
+  reference_payloads_kg: [0.0, 0.035, 0.095]
+  reference_surfaces: [rigid, linear_900, linear_1500]
+  source_command_ids: [5, 2]
+  constant_query_ids: [0, 1, 2, 3, 4, 5, 6, 7]
+  time_s: [0.4, 0.8, 1.6, 2.4]
+  effect_sign: "rapide moins lente"
+  main_measure_candidate: "RMSE sur différence signée de déplacement avant à 2.4 s"
+  separate_interaction_check: "différence des effets entre deux charges, avec maintien hors apprentissage des deux couples"
+  prior_energy_margin_unchanged: 0.05
+  crossfit_rule: "pli k dans 0,1,2. Exclure (i,j) lorsque (j-i) modulo 3 vaut k, pour les deux tau. Familles de validation disjointes."
+  interaction_rule: "sur une colonne de jeu j, retirer les deux couples à comparer du même ajustement, conserver une troisième masse sur j"
+  seeds_allocated: false
+study_02:
+  hidden: "temps de relaxation de la plaque en place"
+  identity_prior: [0.5, 0.5]
+  pre_action_input: "les deux bibliothèques candidates, but, rayon, prix, prior. Aucun identifiant du monde tiré"
+  direct: [[6, 50]]
+  probe: [[6, 30], [5, 20]]
+  wait: [[6, 30], [hold, 20]]
+  fixed_prefix_ticks: 50
+  fixed_prefix_ids: [0, 1, 2, 3, 4, 5, 6, 7]
+  hold_twist: [0.0, 0.0, 0.0]
+  suffix_ticks: 70
+  suffix_ids: [0, 1, 2, 3, 4, 5, 6, 7]
+  total_ticks: 120
+  terminal_goals_mm: [[0, 0], [100, 0], [180, -70], [180, 70], [250, 0]]
+  terminal_radii_mm: [10, 25, 50, 100]
+  minimum_alignment: 0.50
+  fees: [0.0, 0.01, 0.05, 0.10]
+  reference_fee: 0.05
+  price_applies: "une fois à P, aussi si son paquet est masqué"
+  all_goals_equal_weight: true
+  tie: "ne pas sonder, puis plus petit indice"
+  decision_delta: "S_P - S_B - c, B désigne le meilleur choix non payant ajusté sur apprentissage"
+  excess_information: "(S_P - S_P_masked) - (S_B - S_B_masked)"
+  historical_contrast: "S_P - S_D - c et historique L0 conservé séparément"
+commands_vx_vy_yaw:
+  - [0.20, 0.00, 0.00]
+  - [0.25, 0.00, 0.65]
+  - [0.28, 0.00, -0.75]
+  - [0.28, 0.00, 0.75]
+  - [0.24, 0.00, -0.50]
+  - [0.00, 0.00, 1.00]
+  - [0.30, 0.00, 0.00]
+  - [0.23, 0.00, 1.20]
+pilot_candidate:
+  independent_development_families: 16
+  reset_draws: 2
+  main_conditions_per_mass: 6
+  main_prefix_suffix_branches: 46080
+  all_dynamic_conditions_per_mass: 16
+  all_dynamic_prefix_suffix_branches: 122880
+  exclusions: "hors contrôles rigides, précharges jumelles, histoires sources, relectures et étude de convergence"
+  independent_confirmation: false
