@@ -4,7 +4,7 @@
 
 What changes when the next footfall lands before the surface has recovered? Démiurge models a moving plate with a hidden deformation state. Two plates can have the same initial and long-term stiffness yet respond differently to the same load.
 
-[Simulator specification (PDF, FR)](docs/MicroDuck-Specification.pdf) · [Protocol (FR)](PROTOCOL.fr.md) · [Parameters](environment.yaml) · [Run the bench](#run-the-bench)
+[Simulator specification (PDF)](docs/MicroDuck-Specification.pdf) · [Development protocol](PROTOCOL.md) · [Parameters](environment.yaml) · [Run the bench](#run-the-bench)
 
 ## Three independent projects
 
