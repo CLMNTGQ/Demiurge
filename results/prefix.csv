@@ -1,0 +1,7 @@
+dt_ms,prefix,fast_contact_tick,slow_contact_tick,fast_loaded_events,slow_loaded_events,first_sensor_difference_tick,changed_samples
+2.5,direct,34,34,2,2,34,17
+2.5,probe,34,34,2,2,34,17
+2.5,wait,34,34,3,3,34,17
+1.25,direct,35,35,2,2,35,16
+1.25,probe,34,34,2,2,34,17
+1.25,wait,34,34,2,3,34,17

@@ -1,0 +1,6 @@
+-r requirements.txt
+onnxruntime==1.23.2
+scipy==1.17.0
+colorama==0.4.6
+PyOpenGL==4.0.0
+glfw==2.11.1
