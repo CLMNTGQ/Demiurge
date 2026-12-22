@@ -6,6 +6,14 @@ What changes when the next footfall lands before the surface has recovered? Dém
 
 [Simulator specification (PDF)](docs/MicroDuck-Specification.pdf) · [Development protocol](PROTOCOL.md) · [Parameters](environment.yaml) · [Run the bench](#run-the-bench)
 
+## What the simulator can support · 23 December 2026
+
+**Verified progress.** From six one-second snapshots, all 96 branches reproduce exactly in reverse execution order. On a given surface, 159 of 168 forward differences between actions retain their sign and exceed their own sensitivity to the physics step.
+
+**Failure and limitation.** Changing the floor changes those differences by **7.336 mm RMS** in XY, with **6.903 mm** sensitivity to integration step. Only **12 of 56** forward comparisons pass the same check. One launch cannot establish an effect of physical memory. Keep the 5 mm acceptance rule and withhold these labels from both studies.
+
+[Eight corrections per state](ACTION-DRIFT.md) · [When drift starts](FORK-DRIFT.md) · [Original acceptance rules](CROSSING-DESIGN.md) · [Next coordinated experiments](https://github.com/CLMNTGQ/Physical-JEPA/blob/main/nextstep.md)
+
 ## Three independent projects
 
 | Project | Research question | Start here |
