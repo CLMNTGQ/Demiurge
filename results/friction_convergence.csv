@@ -1,0 +1,4 @@
+condition,same_two_sides,max_onset_shift_ms,peak_shift_mm,terminal_drift_mm,upright,decision
+rigid,1,37.5,0,4.94707433,1,hold
+fast,0,235,0.08705695436,11.90376817,1,hold
+slow,0,220,0.02963820001,20.32077151,1,hold

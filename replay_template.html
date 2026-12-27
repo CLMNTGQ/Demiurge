@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Démiurge · MicroDuck replay</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--rule:#393747;--ink:#f6f5fa;--muted:#b0adbf;--purple:#c3a5ff;--amber:#ffb45c}
+body{margin:0 auto;max-width:1120px;padding:24px;color:var(--ink);background:#100f16;font:15px/1.48 system-ui,sans-serif}
+header,.row,.controls,.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{padding-bottom:18px;border-bottom:1px solid var(--rule)}
+small,.tag,label,.kicker{font:600 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1px}
+.tag{color:var(--amber);border:1px solid #735438;border-radius:4px;padding:5px 9px}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.13;letter-spacing:-.04em;margin:28px 0 8px}
+h2{font-size:16px;margin:0}
+p{margin:6px 0 16px;color:var(--muted)}
+.controls{margin:24px 0 14px}
+label{color:var(--muted);flex:1;min-width:260px}
+select,button{display:block;width:100%;margin-top:7px;padding:11px 12px;background:#211e2c;color:var(--ink);border:1px solid #544c65;border-radius:6px;font:500 15px system-ui}
+button{width:90px;cursor:pointer;background:var(--purple);color:#19122b;font-weight:700;margin:0}
+button:focus,select:focus,input:focus{outline:2px solid var(--amber);outline-offset:3px}
+section{padding:18px;background:#191720;border:1px solid var(--rule);border-radius:8px;margin:12px 0}
+.legend{color:var(--muted);font:13px ui-monospace,monospace}
+.legend span:first-child{color:var(--purple)}.legend span:nth-child(2){color:var(--amber)}
+svg{width:100%;display:block;overflow:visible}
+input{flex:1;min-width:80px;accent-color:var(--purple)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 0}
+.metrics>div{border-left:2px solid var(--rule);padding:0 12px}
+strong{font-variant-numeric:tabular-nums;font-size:clamp(18px,3vw,27px);display:block}
+small{color:var(--muted);letter-spacing:.4px}
+output{font:700 15px ui-monospace,monospace;color:var(--ink)}
+footer{color:var(--muted);font-size:13px;margin:18px 0}
+@media(max-width:600px){body{padding:14px}section{padding:12px}.metrics>div{padding:0 5px}small{font-size:10px}.controls{gap:9px}label{min-width:100%}.row{gap:9px}.legend{font-size:12px}button{width:68px}}
+</style></head>
+<body>
+<header><div class="kicker">Démiurge &nbsp; / &nbsp; MicroDuck</div><div class="tag">Engineering only · Hold</div></header>
+<h1>Replaying the same walk at two physics steps</h1>
+<p id="info"></p>
+<div class="controls">
+<label>Surface<select id="world"></select></label>
+<label>First 1,000 ms<select id="plan"></select></label>
+<label>Next 1,400 ms<select id="action"></select></label>
+</div>
+<section>
+<div class="row"><h2>Torso position · top view</h2>
+<div class="legend"><span>━ 2.50 ms</span><span>┄ 1.25 ms</span></div></div>
+<svg id="map" role="img" aria-label="Two torso paths in the launch frame"></svg>
+<div class="row"><button id="play">Play</button><input id="time" type="range" min="1" max="120" value="120" aria-label="Replay tick"><output id="clock"></output></div>
+<div class="metrics">
+<div><small>Current gap</small><strong id="gap"></strong></div>
+<div><small>Peak gap</small><strong id="peak"></strong></div>
+<div><small>Final gap</small><strong id="end"></strong></div>
+</div>
+</section>
+<section>
+<div class="row"><h2>Distance between simulations</h2><div class="legend">5 mm terminal limit</div></div>
+<svg id="drift" role="img" aria-label="Position difference over time in millimetres"></svg>
+<div class="row"><h2>Support load and travel</h2><select id="measure" aria-label="Contact variable" style="width:auto;margin:0"><option value="2">Left foot impulse · N s</option><option value="3">Right foot impulse · N s</option><option value="4">Plate compression · mm</option></select></div>
+<svg id="contact" role="img" aria-label="Selected contact variable over time"></svg>
+</section>
+<footer>Independent settling at each step. The dashed vertical marker is the 1,000 ms decision time. The solid line tracks the current time. Impulse is integrated over each 20 ms policy interval on the target support. Positions use the initial heading frame. Each comparison shares one development seed. No robot measurements or learning targets.</footer>
+<script>
+const data=__TRACE_DATA__;
+const el=id=>document.getElementById(id);
+const colors=['#c3a5ff','#ffb45c'];
+function options(id,labels){labels.forEach((v,i)=>el(id).add(new Option(v,i)))}
+options('world',data.surfaces.map((s,i)=>s.rigid?'Rigid ground':(s.tau_s===null?'Spring':'Plate · '+(s.tau_s*1000)+' ms relaxation')+' (#'+(i+1)+')'));
+function nameOf(c){
+ if(c==='hold')return 'Hold';
+ const [vx,vy,w]=data.twists[c];
+ return (w===0?'Forward':vx===0?'Pivot':w>0?'Left arc':'Right arc')+' ('+c+')'
+}
+options('plan',data.prefixes.map(p=>p.map(([c,n])=>nameOf(c)+' '+20*n+' ms').join(' → ')));
+options('action',data.suffixes.map(c=>c==='hold'?'Hold':nameOf(c)+' · '+data.twists[c][0]+' m/s, '+data.twists[c][2]+' rad/s'));
+const initial=data.suffixes.indexOf(6);
+if(initial>=0)el('action').selectedIndex=initial;
+el('info').textContent=data.curves.length+' paired walks · '+(data.payload*1000).toFixed(1)+' g payload · '+data.mapping.toUpperCase()+' friction mapping · 50 Hz sensors · 200 Hz motors';
+const mm=x=>x.toFixed(2)+' mm';
+const point=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+const label=(x,y,s,a='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" fill="#bcb8c9" font-size="12">'+s+'</text>';
+function line(x,y,xx,yy,c='#393747',dash=''){
+ return '<line x1="'+x+'" y1="'+y+'" x2="'+xx+'" y2="'+yy+'" stroke="'+c+'" stroke-dasharray="'+dash+'"/>'}
+function path(p,c,dashed=false){
+ return '<polyline points="'+p.map(v=>v.join(',')).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="2.3" stroke-linejoin="round" '+(dashed?'stroke-dasharray="6 4"':'')+'/>'}
+function draw(){
+ const i=(+el('world').value*data.prefixes.length+ +el('plan').value)*data.suffixes.length+ +el('action').value;
+ const q=data.curves[i], t=+el('time').value-1, W=Math.max(300,el('map').clientWidth), G=46,R=W-20;
+ const gap=q[t][10],peak=Math.max(...q.map(r=>r[10])),end=q[119][10];
+ el('clock').value=((t+1)*20).toLocaleString('en-US')+' ms';
+ el('gap').textContent=mm(gap);el('peak').textContent=mm(peak);el('end').textContent=mm(end);
+ el('end').style.color=end>5?colors[1]:'inherit';
+ const X=q.flatMap(r=>[r[0],r[5]]),Y=q.flatMap(r=>[r[1],r[6]]);
+ const H=W<520?240:290, scale=Math.min((R-G)/(Math.max(...X,0)-Math.min(...X,0)+20),(H-58)/(Math.max(...Y,0)-Math.min(...Y,0)+16));
+ const x0=G+scale*(10-Math.min(...X,0)), y0=(H-12)/2+scale*(Math.max(...Y,0)+Math.min(...Y,0))/2;
+ let s='';
+ const step=scale<.9?100:50;
+ for(let a=-500;a<=500;a+=step){
+  const x=x0+scale*a, y=y0-scale*a;
+  if(x>=G-5&&x<=R)s+=line(x,18,x,H-32)+label(x,H-15,a);
+  if(y>=16&&y<=H-32)s+=line(G,y,R,y)+label(G-8,y+4,a,'end');
+ }
+ s+=label(G,10,'Lateral (mm)','start')+label(R,H-1,'Forward (mm)','end');
+ [0,5].forEach((col,j)=>{
+   const p=q.map(v=>[x0+scale*v[col],y0-scale*v[col+1]]);
+   s+=path(p,'#494353',!!j)+path(p.slice(0,t+1),colors[j],!!j)+point(...p[t],j?3:5,colors[j]);
+ });
+ el('map').setAttribute('viewBox','0 0 '+W+' '+H);el('map').innerHTML=s;
+ function series(id,cols){
+  const f=el(id),h=168,x=m=>G+((R-G)*m/2400);
+  const a=q.flatMap(v=>cols.map(c=>v[c])),min=Math.min(0,...a),max=Math.max(.001,...a,id==='drift'?5:0)*1.1;
+  const y=v=>128-100*(v-min)/(max-min);
+  let u='';
+  for(const z of [min,(min+max)/2,max])u+=line(G,y(z),R,y(z))+label(G-6,y(z)+4,z.toFixed(max<1?3:1),'end');
+  for(const m of [0,1000,2400])u+=label(x(m),150,m+' ms',m===0?'start':m===2400?'end':'middle');
+  u+=line(x(1000),20,x(1000),132,'#948ba6','4 4');
+  if(id==='drift')u+=line(G,y(5),R,y(5),'#ffb45c','4 4');
+  cols.forEach((c,j)=>{
+   const p=q.map((v,k)=>[x(20*(k+1)),y(v[c])]);
+   u+=path(p,colors[j],!!j)+point(...p[t],3,colors[j]);
+  });
+  const here=x((t+1)*20);
+  f.setAttribute('viewBox','0 0 '+W+' '+h);f.innerHTML=u+line(here,20,here,132,'#fff');
+ }
+ series('drift',[10]);const m=+el('measure').value;series('contact',[m,m+5]);
+}
+let timer;
+function stop(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+el('play').onclick=()=>{
+ if(timer){stop();return}
+ if(+el('time').value===120)el('time').value=1;
+ el('play').textContent='Pause';draw();
+ timer=setInterval(()=>{el('time').value=+el('time').value+1;draw();if(+el('time').value===120)stop()},20);
+};
+for(const id of ['time','world','plan','action','measure'])el(id).oninput=()=>{stop();draw()};
+window.addEventListener('resize',draw);draw();
+</script></body></html>

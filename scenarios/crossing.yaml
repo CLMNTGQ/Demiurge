@@ -1,0 +1,15 @@
+# Same exposed development start as the articulated crossing. SI units.
+schema: demiurge/scenario-1
+friction_index: dof
+seed: 20261222
+payload_kg: 0.0675
+physics_dt_s: 0.0025
+surfaces:
+  - {rigid: true}
+  - {rigid: false, tau_s: 0.08, gap_m: 0.0079}
+  - {rigid: false, tau_s: 0.80, gap_m: 0.0079}
+prefixes:
+  - [[6, 50]]
+  - [[6, 30], [5, 20]]
+  - [[6, 30], [hold, 20]]
+suffixes: [0, 1, 2, 3, 4, 5, 6, 7]
