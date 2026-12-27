@@ -2,7 +2,7 @@
 
 **A shared MuJoCo simulator for MicroDuck.** Replay sensor histories, branch from a saved walking state and compare alternative commands under controlled changes of payload and support mechanics.
 
-[Run a scenario and open the replay viewer](SCENARIOS.md) · [Install MicroDuck](CROSSING.md#reproduce) · [Run the isolated bench](#run-the-bench)
+[Engineering next steps](nextstep.md) · [Run a scenario and open the replay viewer](SCENARIOS.md) · [Install MicroDuck](CROSSING.md#reproduce) · [Run the isolated bench](#run-the-bench)
 
 **Engineering decisions** · [0001 · Simulator boundary](ADR/0001-simulator-boundary.md) · [0002 · Motor sampling](ADR/0002-force-sampling.md) · [0003 · Friction adapter](ADR/0003-friction-adapter.md)
 
