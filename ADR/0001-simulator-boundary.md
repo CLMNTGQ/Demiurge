@@ -17,3 +17,9 @@ The first scenario format describes a single diagnostic start with explicit SI q
 ## Amendment before generating the corrected branches
 
 The [friction audit](../FRICTION-INDEX.md) identified a row-index error while the new interface was being built. Retain the full 72-case original-controller comparison. Run the exact same comparison using the DOF adapter, irrespective of how it affects drift. Require the caller to select the mapping explicitly. Record that choice in every pack. The synchronized timing intervention remains separate. Do not mix controllers in a comparison or treat an improved count as qualification.
+
+## Interface review · 27 December 2026
+
+The [scenario runner](../scenario.py) writes a `demiurge/branches-1` manifest with the scenario, clocks, versions, source and asset digests, trace and file hashes, and the trial table digest. It sets `split=diagnostic-only` and `downstream=hold`. These fields describe intended use. The files still contain privileged data and must stay with the evaluator.
+
+The correction view returns detached, read-only copies of commands and sensors through tick 50, or no packet when masked. [Contract tests](../test_scenario.py) check replay order and visibility on a test double. They do not certify downstream isolation in a running consumer. [ADR-0003](0003-friction-adapter.md) documents the controller adapter. [ADR-0002](0002-force-sampling.md) governs force sampling independently.
