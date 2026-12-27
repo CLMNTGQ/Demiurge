@@ -4,7 +4,7 @@
 
 [Run a scenario and open the replay viewer](SCENARIOS.md) · [Install MicroDuck](CROSSING.md#reproduce) · [Run the isolated bench](#run-the-bench) · [Engineering decisions](ADR/0001-simulator-boundary.md)
 
-## Engineering status · 26 December 2026
+## Engineering status · 27 December 2026
 
 **Diagnostic use only.** At a fixed step, every branch in the example repeats exactly in reverse execution order. With the new friction mapping, changing the integration step from 2.5 to 1.25 ms still moves 57 of 72 endpoints by more than 5 mm. One development start underlies the entire comparison.
 
@@ -15,7 +15,7 @@
 | [Scenario runner](scenario.py) | YAML, one-second decision boundary, matched alternatives, sensor records and verified replay | The packs remain with the evaluator. |
 | [Offline viewer](SCENARIOS.md) | Two trajectories, separation over time, foot impulses and plate compression | This is a trajectory viewer for simulated runs. |
 
-The [seam diagnostic](SEAM.md) found the right foot sharing load across two supports around 625 ms. The [force refresh](MOTOR-SYNC.md) and [footfall alignment](EVENT-ALIGNMENT.md) checks each failed as standalone explanations. Keep the [original acceptance rules](CROSSING-DESIGN.md) and inspect foot position and velocity before the first contact.
+The [seam diagnostic](SEAM.md) found the right foot sharing load across two supports around 625 ms. The [force refresh](MOTOR-SYNC.md) and [footfall alignment](EVENT-ALIGNMENT.md) checks each failed as standalone explanations. The [pre-contact restarts](APPROACH.md) now isolate a second problem. With identical states at 460 ms, the two integration steps agree on whether early right support occurs in all six comparisons. Three endpoints still differ by more than 5 mm, including both slow-plate cases. The [original acceptance rules](CROSSING-DESIGN.md) remain in force.
 
 ## Two studies use this simulator
 
