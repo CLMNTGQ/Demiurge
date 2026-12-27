@@ -1,0 +1,48 @@
+{
+  "access": "evaluator only",
+  "assets": {
+    "bam.tar.gz": "46fb7ecf4b4fe254f24b6bd6cc886b698739a2ac35f07192c0dbd22355185bf6",
+    "microduck_rl.tar.gz": "328f43d26fb426e97a81d6445f0582adb652260d1f0c0503830be99706f83a0b",
+    "velstand.onnx": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a"
+  },
+  "clocks": {
+    "end_tick": 120,
+    "fork_tick": 50,
+    "motor_hz": 200,
+    "policy_hz": 50
+  },
+  "inputs": {
+    "REFRESH-DESIGN.md": "79cf46c949fdc987e1e1f95a22aa20a3489ed15d4a21fede01a21d2b678b7cd6",
+    "bench.py": "308497aecf368059872d5be2a36e6ba4e71d15db0bd999d6826ff0a578515ebe",
+    "crossing.py": "e09b2f82d9810bb99395f997e059f22433b39d659e38ee71198f37fef0cd9c77",
+    "crossing_assets.py": "35dff30269a6dcfdb24f317449737a588820eca7818216ede0b65f729be8c2f5",
+    "crossing_check.py": "3913458542852bdc34714cd7e41d92ffce85ca43cccdf2c4e28ebe537709194e",
+    "environment.yaml": "5cb8db7eea9f291dc0ca886909a7b9d28fc484243aeaf36df232265c1bb55641",
+    "friction_index.py": "b6aeee0174d2fe811f900733ed1327e8544bb1b21583d88c9fe80290e5407df9",
+    "motor_sync.py": "e0e18864f3f27bf6029b134cd6406c4d644a3c0e566c19ee67b231890b917e24",
+    "refresh.py": "a8086b7a20e4b81bceb57b394db34bc5ec6b189a3716727e49b0f62fad8692ae",
+    "requirements-crossing.txt": "d91b6d751ab6ca13c36c052ba69d9fdf1b791ea7afb8c99a3b8de2fe3cb30771",
+    "requirements.txt": "bfb7a24743ed849fd48e5c2b559aa5343983be83d29641620d3e7f1ec4d680f0",
+    "results/friction_trials.csv": "c40f1bbd0bb4f1eead6c0189ac2e48694eb58af76064a3e4ba5857e3e8773650"
+  },
+  "lineage": "engineering only, exposed reference first",
+  "outputs": {
+    "refresh_contacts.csv": "3f69bb1275f60b46be72ac314cad7ea02eae35cc6c0f38f36235933aa82a1563",
+    "refresh_screen.csv": "9fc31a86dc075da48b675ec5619c05f62d77e7ddcbbd2a7eaa93666b549dc2e6",
+    "refresh_trials.csv": "5135bec09721974ddd5008d26ac0319d86e8b39cac0a027a9f9d098d456a733f"
+  },
+  "public_precontact": "equal",
+  "release": false,
+  "replay": "exact",
+  "schema": "demiurge/refresh-1",
+  "starts": [
+    20261222,
+    62027101,
+    62027102
+  ],
+  "units": "SI, summaries mm and ms",
+  "versions": {
+    "mujoco": "3.10.0",
+    "numpy": "2.3.5"
+  }
+}

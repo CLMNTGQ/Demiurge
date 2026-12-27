@@ -1,0 +1,9 @@
+# Do the other starts show the same local contact sensitivity?
+
+27 December 2026 · Post hoc engineering check after the [single-start diagnosis](INTERVAL-REFINEMENT-DESIGN.md). The single-start result and [three-start screen](REFRESH-DESIGN.md) were already visible.
+
+Use the same 460 to 470 ms window on every start. Report the two individual 5 ms intervals even if the contact phase differs. The comparison covers the three existing starts, two native resolutions, the slow and rigid targets, and both force sampling schedules. No reselection of a take-off or landing time. Exclude no run. Require that the target has never been touched through this window. Stop the comparison on any violation or replay mismatch.
+
+From each native history take a copy immediately after each motor update at 460 and 465 ms. Compare pelvis velocity at the end of 5 ms on copies stepped at 2.5 and 1.25 ms with the same applied motor torque. Repeat separately with right sole collisions suppressed and all contacts disabled. Check reversed order, private-copy consistency and the complete unmodified 2,400 ms native digest against the multi-start archive. Retain every intervention and timing, including adverse changes.
+
+For each history take the larger of the two within-window velocity gaps under normal contacts. Compare it to the larger of the two gaps without the right sole. Count strict decreases, ties within 1e-9 mm/s and increases. Also report whether the native right sole carried any normal load during the two intervals at either substep. Quantify small changes without treating roundoff as a practical improvement. If the result varies across histories, limit the explanation to the affected phases. The windows are repeated diagnostics, not independent samples. This intervention does not modify the live walk, identify a physical friction law or qualify an endpoint.

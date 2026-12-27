@@ -1,0 +1,18 @@
+# Do disturbances precede the next motor update?
+
+27 December 2026 · Engineering protocol for the 29 December review · [Starting revision](https://github.com/CLMNTGQ/Demiurge/commit/e8db0e1dcdfcaba281823a2c4b53c9c23a9c396e) · [Restart data](results/restarts.csv)
+
+## Question and decision rule
+
+Do the two physics steps drift only after the target begins to interact with the robot or after feedback changes? A simpler explanation is that the integration of the approach stance is already step-sensitive, even under the same applied motor command. The first interval has a common mechanical, solver and controller state and a shared motor update. If it produces different pelvis velocities before any target touch, the target and a changed feedback command are unnecessary for that local error. If it also occurs on the rigid control, plate relaxation is unnecessary. A local error does not by itself explain the terminal displacement.
+
+For diagnosis only, report the first difference in each signal and its magnitude, using an absolute 1e-12 guard in SI or native action units to suppress roundoff. Distinguish the start of the interval for control inputs from its end for accumulated and state variables. Compare the largest single-interval velocity difference on either path before contact and from first touch through 1,400 ms. Check that the release of the second loaded support is covered on all paths. Retain the original force hysteresis and onset definitions. Do not equate any diagnostic guard with a physical tolerance.
+
+## Fixed comparisons
+
+- Reuse the exposed launch, DOF-indexed BAM, 67.5 g payload, command 6 and the two 460 ms restart states per surface from [the approach study](APPROACH.md). Hold the native prefix at 2.5 or 1.25 ms. Compare two continuations from each restart at 2.5 and 1.25 ms on the slow plate and the matched rigid target. Preserve all delays, policy, control and sensor clocks, contact parameters and solver settings.
+- Record live 5 ms intervals from 460 through 1,400 ms. Capture policy output, delayed motor targets, external load seen by BAM with its existing sampling phase, commanded torque and mean applied actuator torque. Integrate top normal impulses and force-weighted horizontal slip separately for each foot on approach and target. Record pelvis translation and velocity from the free joint at interval end and guide travel. Use the existing XY frame. Retain any target touch, including a weak or edge touch.
+- Immediately *after* each live motor update, copy the complete physics state including plate memory. Advance copies by one 5 ms motor interval at each step, retaining identical controls, damping and friction budgets and updating the passive guide at each physics substep. No extra feedback update. Discard these local branches. Require a copy at the live resolution to reproduce the live interval exactly. Compare both restart resolutions and repeat with reversed continuation and copy order.
+- Run the live continuations to 2,400 ms. Check all eight complete trajectory digests against the earlier restarts. Stop on any clock, replay or warning failure. Compare the timing of the first changes in input, feedback, applied torque, contact impulse and pelvis motion. Report numerical evidence on all four pairs including failures. Do not infer causation from a peak or sum local errors across a closed loop.
+
+This conditional test cannot qualify a crossing. Retain [all independent cold-start limits](CROSSING-DESIGN.md). The 2 January engineering review requires separate starts. Any 5 January scenario exchange remains conditional on qualification. These traces are evaluator-only.

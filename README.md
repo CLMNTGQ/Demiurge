@@ -6,7 +6,11 @@
 
 ## Engineering status · 27 December 2026
 
-**Diagnostic use only.** At a fixed step, every branch in the example repeats exactly in reverse execution order. With the new friction mapping, changing the integration step from 2.5 to 1.25 ms still moves 57 of 72 endpoints by more than 5 mm. One development start underlies the entire comparison.
+**Diagnostic use only.** With corrected motor friction, [refreshing intermediate force samples](REFRESH.md) passes five of nine cold-start comparisons, up from two. Support timing passes in all nine with the refresh. Four endpoints still exceed 5 mm. The default sampling schedule remains unchanged.
+
+The [5 ms diagnostic](INTERVAL.md) locates a contact-sensitive interval on the approach before the foot touches the target. An [independent label check](REFRESH.md#can-a-small-displacement-still-change-a-success-label) finds six binary success changes even among branches meeting the endpoint tolerance. [Engineering decision](ADR/0002-force-sampling.md)
+
+At a fixed step, every branch in the example repeats exactly in reverse execution order. With the new friction mapping, changing the integration step from 2.5 to 1.25 ms still moves 57 of 72 endpoints by more than 5 mm. One development start underlies the entire comparison.
 
 | Component | Available now | Limit |
 | --- | --- | --- |

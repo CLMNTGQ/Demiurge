@@ -1,0 +1,9 @@
+# Retest the fixed-material histories after correcting motor friction
+
+27 December 2026 · Engineering only · [Original diagnostic](CROSSING-DESIGN.md)
+
+Use the corrected DOF lookup with the original sampling schedule. Keep the 800 ms relaxation time, support geometry, 7.9 mm gap and 67.5 g payload fixed. Apply the same analytical preparation as before (5 mm indentation for 400 ms, then flush for 100 or 1,000 ms). Include 8,000 ms rest, unprepared, identical replay and the two rest times without the memory branch. Test the reference seed and the two fixed engineering starts in the [timing design](REFRESH-DESIGN.md), at both 2.5 ms and 1.25 ms with independent settling. Execute command 6 through 2,400 ms. No tuning. Use only engineering metrics. This check can proceed on an unqualified simulator.
+
+Check equal launch position and velocity, exact within-condition replay, analytical initial deformation and equality of the two memoryless traces. Record pre-contact sensor mismatch if present, the release force from the initialized internal state, internal deformation just before first target touch and the second loaded support's peak displacement. A material preparation here is a prescribed initial condition. It does not simulate a mechanical latch.
+
+Compare shorter minus longer rest on each start. Keep falls, foot order changes and missing events visible. Report a candidate only if the two histories and two resolutions have matching first and second support sides, two events, alignment at least 0.5, the same nonzero contrast sign and magnitudes above both 0.5 mm and their own step sensitivity. Separately report timing and endpoint checks across resolutions for both preparations. Retain the broader simulator hold on any failure of the original qualification rules. No result licenses model training or a claim about a robot in the physical world.
