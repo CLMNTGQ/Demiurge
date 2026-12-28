@@ -11,4 +11,4 @@ Separate the physical effects of foot contact and floor recovery from numerical 
 
 ## Current status
 
-**Walking validation remains open.** [Changing the integration step](LAUNCH.md) can shift the endpoint even from an identical start. The [reference recordings](BODY.md) support sensor checks on three exposed starts.
+**Walking validation remains open.** The simulated endpoint shifts by more than 5 mm on two of three starts even on [continuous rigid ground](LATERAL-SEAM.md). The [alternative contact model](LOCAL14.md) failed all nine walking checks. The reference is unchanged.

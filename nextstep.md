@@ -1,6 +1,6 @@
 # Démiurge engineering next steps · 28 December 2026
 
-**Release on hold.** The [contact experiments](CONTACT.md) rule out the proposed 10 ms refinement as a sufficient repair. All starts remain exposed. Dates are conditional review points.
+**Release on hold.** The [alternative contact model](LOCAL14.md) and [10 ms refinement](CONTACT.md) both fail the original walking criteria. All starts remain exposed. Dates are conditional review points.
 
 ## Completed
 
@@ -17,11 +17,14 @@
 - [x] [Isolated hinges and imposed contact motion](ISOLATION.md). At coincident states normal forces agree, yet impulse estimates change with sampling. Only 4/9 complete walks pass the finest adjacent pair. The original 2.5 / 1.25 ms screen remains at 2/9 with the original motor timing.
 - [x] [Crossed independent settling and walking grids](LAUNCH.md). With a common settled state, endpoint differences reach 35.66 mm. With a fixed walking step, changing the launch shifts endpoints by up to 46.68 mm.
 - [x] [Exported the common rigid reference](BODY.md) with a separate reset reading. No reference load pair gives a consistently resolved floor-effect change across all starts.
+- [x] [Compared the uninterrupted floor to the seam](LATERAL-SEAM.md) with both plates and three exposed starts. The 5 mm discrepancy can precede the leading foot reaching the boundary.
+- [x] [Replayed 232 matched windows](LOCAL14.md) on commands 2, 5 and 6. The first interval has the same discrepancy across commands. The turn never touches the target and stays within 0.20 mm of the other endpoint.
+- [x] [Rejected the elliptic cone](ADR/0007-isolate-contact-formulation.md) after 0/9 passes at the original steps. No default change.
 
-## 29 December · localize lateral drift before the next repair
+## 29 December · measure propagation from one interval
 
-- [ ] Keep all three starts and both finest step directions. Add an unbroken rigid control alongside the rigid seam and the two plates. Log displacement and lateral speed at reset, before the seam, at first geometry touch and at sustained support. Check queue state, torque and impulses on each foot. Preserve the existing force and duration definitions. A discrepancy before touching the seam cannot require the plate law.
-- [ ] From matched snapshots around the first lateral discrepancy, replay the natural contact and prescribed foot path at both resolutions. Quantify common lateral drift and fast-minus-slow residual separately. Test the same mechanism on command 2 with command 5 as the no-plate-contact control. Do not select any physical parameters by study performance.
+- [ ] For each exposed start, plate and command 2, 5 or 6, clone the complete state at launch. Change only the first 5 ms integration grid, in both directions between 0.625 and 0.3125 ms. Rejoin the native grid with live feedback, original delay queues, motor timing, plate memory and random stream. Include a same-grid copy and a full alternate-grid walk from that same launch. Reproduce the native hash before interpreting a changed path.
+- [ ] Repeat separately at the first motor interval of each 20 ms tick through 400 ms. Predefine the intervals independently of contact and endpoint outcomes. Compare the signed lateral deviation, velocity, contact order, delay, torque and XY after 20, 100 and 400 ms and at 2,400 ms. Keep every failure and all three starts. A single isolated interval exceeding 5 mm at the endpoint demonstrates sufficiency for that path. If none does, test accumulation over consecutive intervals before changing contact parameters. A short-window result cannot release a walking bank.
 
 ## 2 January 2027 · qualify a revised candidate
 
