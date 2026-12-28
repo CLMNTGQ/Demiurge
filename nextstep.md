@@ -13,11 +13,15 @@
 - [x] [Compared live control and full playback](FEEDBACK12.md) with both donor steps, preserving the motor loop and clocks. Every cross-step recipient lost upright alignment, including those on rigid ground.
 - [x] Isolated the extra spring on [two guided contact fixtures](LADDER.md). Every enabled impact case engages it. Slow loading separates the highest payload but the relaxing plate crosses only after the walking horizon. These results have no release authority.
 
-## 29 December · localize divergence before choosing a repair
+- [x] [Localized the first differences](FIRST-DIVERGENCE.md) at a 5 ms motor boundary in all nine live pairs. In the rigid replay, first touch is unchanged but the duration above 1 N crosses the 10 ms event threshold.
+- [x] [Isolated hinges and imposed contact motion](ISOLATION.md). At coincident states normal forces agree, yet impulse estimates change with sampling. Only 4/9 complete walks pass the finest adjacent pair. The original 2.5 / 1.25 ms screen remains at 2/9 with the original motor timing.
+- [x] [Crossed independent settling and walking grids](LAUNCH.md). With a common settled state, endpoint differences reach 35.66 mm. With a fixed walking step, changing the launch shifts endpoints by up to 46.68 mm.
+- [x] [Exported the common rigid reference](BODY.md) with a separate reset reading. No reference load pair gives a consistently resolved floor-effect change across all starts.
 
-- [x] Test [bounded policy playback](SHORT-REPLAY.md) at 20, 40 and 100 ms. Keep both donor directions and live control. Do not select a duration by its terminal distance.
-- [ ] At identical motor boundaries, log the earliest disagreement in requested torque, friction state, contact set and applied force for rigid and deformable surfaces. Track divergence around the first change in support order, including paths that still satisfy XY tolerance. Preserve command 5 as the no-contact reference.
-- [ ] Separate actuator integration from contact integration. Run an isolated joint replay under the recorded targets and a prescribed-motion contact check with the same foot trajectory. Compare both against a finer step before proposing a change. Leave the default unchanged unless the complete walking screen passes.
+## 29 December · localize lateral drift before the next repair
+
+- [ ] Keep all three starts and both finest step directions. Add an unbroken rigid control alongside the rigid seam and the two plates. Log displacement and lateral speed at reset, before the seam, at first geometry touch and at sustained support. Check queue state, torque and impulses on each foot. Preserve the existing force and duration definitions. A discrepancy before touching the seam cannot require the plate law.
+- [ ] From matched snapshots around the first lateral discrepancy, replay the natural contact and prescribed foot path at both resolutions. Quantify common lateral drift and fast-minus-slow residual separately. Test the same mechanism on command 2 with command 5 as the no-plate-contact control. Do not select any physical parameters by study performance.
 
 ## 2 January 2027 · qualify a revised candidate
 

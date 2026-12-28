@@ -11,4 +11,4 @@ Separate the physical effects of foot contact and floor recovery from numerical 
 
 ## Current status
 
-**Walking trajectories remain under validation.** The [live controller](FEEDBACK12.md) keeps the robot upright, but changing the integration step still shifts some endpoints by more than 5 mm. Two [guided fixtures](LADDER.md) isolate load and contact effects.
+**Walking validation remains open.** [Changing the integration step](LAUNCH.md) can shift the endpoint even from an identical start. The [reference recordings](BODY.md) support sensor checks on three exposed starts.

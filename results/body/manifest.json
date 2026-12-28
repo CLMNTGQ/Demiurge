@@ -1,0 +1,56 @@
+{
+  "aperture": "20 relative joint and inertial measurements, known command, post-tick only",
+  "assets": {
+    "bam.tar.gz": "46fb7ecf4b4fe254f24b6bd6cc886b698739a2ac35f07192c0dbd22355185bf6",
+    "microduck_rl.tar.gz": "328f43d26fb426e97a81d6445f0582adb652260d1f0c0503830be99706f83a0b",
+    "velstand.onnx": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a"
+  },
+  "commands": [
+    5,
+    2
+  ],
+  "evaluator_only": [
+    "seed",
+    "payload_g",
+    "dt_ms",
+    "body_meta.csv",
+    "body_start.csv"
+  ],
+  "frame": "onboard IMU and policy joint order",
+  "friction": "dof",
+  "groups": [
+    "gyro rad/s x3",
+    "accelerometer m/s^2 x3",
+    "relative joints rad x14"
+  ],
+  "inputs": {
+    "BODY-DESIGN.md": "ad05c3af1b8f16333a8a6a2f67906651f1afc6fcd871d94f4e2c9f61b47e08ea",
+    "body_export.py": "7fc93809118db45eea777c30c8c36cd161045ef6565b5f4bf5f770e715822010",
+    "crossing.py": "e09b2f82d9810bb99395f997e059f22433b39d659e38ee71198f37fef0cd9c77",
+    "crossing_assets.py": "35dff30269a6dcfdb24f317449737a588820eca7818216ede0b65f729be8c2f5",
+    "environment.yaml": "5cb8db7eea9f291dc0ca886909a7b9d28fc484243aeaf36df232265c1bb55641",
+    "friction_index.py": "b6aeee0174d2fe811f900733ed1327e8544bb1b21583d88c9fe80290e5407df9",
+    "requirements-crossing.txt": "d91b6d751ab6ca13c36c052ba69d9fdf1b791ea7afb8c99a3b8de2fe3cb30771",
+    "scenario.py": "b9680cc9e9b41a08ebdecb7dcb305f747fab2496eabedaa43206937a1b6d7915",
+    "scenarios/linear.yaml": "8c9adf1e81202e36f1380bdb8a5011b9488a4413c238fd01c4cb1a5a7fbf0271"
+  },
+  "lineage": "independent settling with the indicated seed and load, shared across surfaces",
+  "motor_hz": 200,
+  "outputs": {
+    "body.csv": "0c0294d51b3d2999ac2ef271a7e37074831e75b4c1d1e1515a7a01a49acb8c81",
+    "body_meta.csv": "124bc6cbe381186c906415f0c5b48ba09656a5ae767b59a966319e6a0b7b492d",
+    "body_start.csv": "3578a126ff469546b09e5d3d4a02750e58395de5e7b4fadb4cdf7aa48bac4dcc"
+  },
+  "parent": "aeb97b310b34248d8f0a59eabb95c1fab38d2e9b",
+  "policy": "velstand_v10",
+  "release": false,
+  "sampling": "reset before command, then post-tick 50 Hz, 10 significant digits",
+  "schema": "demiurge/body-observations-1",
+  "seeds": [
+    20261222,
+    62027101,
+    62027102
+  ],
+  "split": "exposed engineering only",
+  "ticks": 120
+}

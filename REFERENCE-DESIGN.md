@@ -1,0 +1,7 @@
+# Is a load-dependent reference displacement stable enough to interpret?
+
+28 December 2026 · Post hoc engineering check on [exposed reference walks](EXCITATION-DESIGN.md). The endpoint drifts and sensor audit are already known. Fix the contrasts before computing these tables. No new walks or scoring of forecasts.
+
+Retain both integration steps, all three starts and each of the 0, 35 and 95 g references. Within one load and start subtract the slow support's terminal forward travel from the fast support's travel for commands 5 and 2. Include 6 as a separate check. Command 5 should give zero at both resolutions. For commands reaching the plate apply the existing signed displacement test from [REFRESH-DESIGN.md](REFRESH-DESIGN.md). Require both values to have the same strict sign and each magnitude to exceed the absolute change across steps.
+
+Then subtract the lighter effect from the heavier effect for all three pairs of reference masses under the same seed. Apply the same rule to the difference. Count stable comparisons locally and cases where all three starts pass and agree on the sign. Keep all original endpoint failures visible even when differencing cancels their drift. A stable sign alone cannot qualify walking or establish a learnable response. In particular these references have different masses, commands and reset structure from the proposed scientific comparison. They cannot substitute for either study.
