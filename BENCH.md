@@ -2,6 +2,8 @@
 
 [Scenario runner and replay viewer](SCENARIOS.md) · [Simulator specification](docs/MicroDuck-Specification.pdf) · [Reference parameters](environment.yaml)
 
+[Guided impact and ramp tests](LADDER.md) · [Policy playback](FEEDBACK12.md) · [Short replay and recovery](SHORT-REPLAY.md)
+
 ## One load, two responses
 
 ![Plate displacement under the same 9.23 N force. At 600 ms the fast plate reaches 8.04 mm and the slow plate 5.86 mm. Only the fast plate crosses the 7.9 mm threshold.](docs/response.svg)

@@ -10,12 +10,14 @@
 - [x] Checked [source excitation](EXCITATION-DESIGN.md) across the three starts. Command 5 is a no-contact control. Command 2 carries a material difference with unstable endpoints.
 - [x] Logged [full gait curves](PHASE-DESIGN.md) at 50 Hz. The largest drift before the first possible plate contact is 3.411 mm. Eleven pairs exceed 5 mm at least once and nine finish above it.
 - [x] [Crossed approaches and subsequent step sizes](RESTART.md). All 36 native hashes match. At fixed approach, 0/36 pairs exceed 5 mm at the second support comparison and 13/36 do at the endpoint. At fixed continuation step the corresponding counts are 8/36 and 19/36.
+- [x] [Compared live control and full playback](FEEDBACK12.md) with both donor steps, preserving the motor loop and clocks. Every cross-step recipient lost upright alignment, including those on rigid ground.
+- [x] Isolated the extra spring on [two guided contact fixtures](LADDER.md). Every enabled impact case engages it. Slow loading separates the highest payload but the relaxing plate crosses only after the walking horizon. These results have no release authority.
 
-## 29 December · measure amplification through feedback
+## 29 December · localize divergence before choosing a repair
 
-- [ ] Freeze a comparison between live feedback and replay of the policy outputs recorded after the pre-contact snapshot. Use both donor steps, retain the motor loop, delay queues, clocks and the rigid control. Require exact native trajectories for each donor before interpreting any change.
-- [ ] Compare the paired XY paths through the second loaded support and the endpoint. Report command, motor and contact divergence, missing supports and changes of side order. Persistence under policy replay leaves the actuator and contact models to test separately.
-- [ ] Check whether the same mechanism explains command 2. Preserve 5 for body information and as a negative material control. Do not select simulator settings based on a learning score.
+- [x] Test [bounded policy playback](SHORT-REPLAY.md) at 20, 40 and 100 ms. Keep both donor directions and live control. Do not select a duration by its terminal distance.
+- [ ] At identical motor boundaries, log the earliest disagreement in requested torque, friction state, contact set and applied force for rigid and deformable surfaces. Track divergence around the first change in support order, including paths that still satisfy XY tolerance. Preserve command 5 as the no-contact reference.
+- [ ] Separate actuator integration from contact integration. Run an isolated joint replay under the recorded targets and a prescribed-motion contact check with the same foot trajectory. Compare both against a finer step before proposing a change. Leave the default unchanged unless the complete walking screen passes.
 
 ## 2 January 2027 · qualify a revised candidate
 

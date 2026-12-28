@@ -1,0 +1,34 @@
+{
+  "axis": "positive down",
+  "inputs": {
+    "LADDER-DESIGN.md": "8099f161b6e70af014937df0dd7ecb608decacbe6d10a3cf14d3db840fb1d0f2",
+    "bench.py": "308497aecf368059872d5be2a36e6ba4e71d15db0bd999d6826ff0a578515ebe",
+    "environment.yaml": "5cb8db7eea9f291dc0ca886909a7b9d28fc484243aeaf36df232265c1bb55641",
+    "ladder.py": "58bd6db9580049ed8ea5fe744afab81e91793a779db4a70ad55a4d2341496ef2",
+    "requirements.txt": "bfb7a24743ed849fd48e5c2b559aa5343983be83d29641620d3e7f1ec4d680f0"
+  },
+  "lineage": "deterministic ideal preparations, common launch within level",
+  "outputs": {
+    "effects.csv": "58a92ce55ad3d076ee5a7c58e7c1b1404c69de94123f7279377cf2d1d69b48e6",
+    "runs.csv": "5baf3844d287b673927fa531179b0d306b3308fb4bd6228910bf43245c4d0c41",
+    "samples.csv": "5819b6ed64118ec6075aba302047309e8f71ac207263db3a7831a9f082612ad9"
+  },
+  "parent": "ac39decf6a92a6431662d0b94ea3397bbc2d3313",
+  "policy": null,
+  "pulse": "trunk from 0 to 120 ms exclusive",
+  "random_streams": null,
+  "release": false,
+  "samples": "zero and post-step at 50 Hz",
+  "schema": "demiurge/ladder-1",
+  "steps_ms": [
+    2.5,
+    1.25,
+    0.625
+  ],
+  "units": "mm, ms, mm/s, g, N, N s",
+  "use": "engineering evaluator only",
+  "versions": {
+    "mujoco": "3.10.0",
+    "numpy": "2.3.5"
+  }
+}

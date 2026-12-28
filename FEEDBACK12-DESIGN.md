@@ -1,0 +1,17 @@
+# Does removing policy feedback reduce divergence after the approach?
+
+28 December 2026 · Engineering protocol for review on 29 December. The [live results](RESTART.md) and [command excitation checks](CONTACT.md) are known. Recorded-output comparisons are new. No fitting, changes of policy, release or study targets.
+
+## Conditions and intervention
+
+For all 18 cases of the [restart experiment](RESTART-DESIGN.md), keep each of the two independently settled pre-contact histories separate. Use the same frozen boundary per case. For each of these 36 snapshots run both live continuations at 2.5 and 1.25 ms. Preserve the 50 Hz policy, 200 Hz motor feedback, delays, controller state, physics and original or refreshed motor schedule. Record the 14-component policy output sequence of each live continuation. From the identical snapshot, force the same recorded outputs on both continuations, once for each donor step. Only the policy output is clamped. Delayed targets must match exactly under shared playback. Motor torques remain free to react. Verify all archived live hashes, both donors replaying their own step byte for byte, and repeated cross-step playback in reverse order. Stop on mismatch. These post-boundary output sequences belong exclusively to the evaluator.
+
+## Measures and decisions
+
+The reference is the XY discrepancy of the two live suffixes from the same history. Compare each donor's XY discrepancy at the same times. The early tick is the first common tick containing or following the latest second sustained plate onset over all six paths for that history. Also retain native second onsets, support order, minimum alignment and missing support. Omit only the early distance on missing second support. Report each endpoint at 2,400 ms and keep missing supports in the total. Count gaps above 5 mm (descriptive early, original tolerance at the endpoint). Measure peak policy, delayed target and motor output disagreement by maximum absolute component and include cumulative plate normal impulse discrepancy and peak paired XY through each horizon. Report full counts and medians, both donor directions and the range of paired mean changes over the three reset seeds. Cases within a seed share histories. No independent sampling intervals or causal attribution to a specific solver component.
+
+For each history consider the entire range of the two playback endpoint gaps. A strict decrease for both donors is consistent with policy amplification. A strict increase for both is consistent with stabilizing feedback. Otherwise classify as donor-dependent or tied. Count live failures for which both donors pass, only one passes, or neither passes. Retain newly failing cases. A shared-output discrepancy above 5 mm shows that divergent policy sequences are unnecessary for that failure. No intervention can qualify the default by itself.
+
+## Separate check on command 2
+
+After the command 6 checks, apply the same diagnostic to all 27 original-sampling curved walks in the existing reference grid (three starts, 0/35/95 g, each on its reference and fast and slow supports). Lock the boundary to the complete 20 ms tick preceding the earliest archived touch bin across the two native runs. Match both native hashes for each case. An off-diagonal continuation has no archived digest, so require exact own-output reproduction as above. Keep these 54 histories separate. No target load or new family enters the comparison.
