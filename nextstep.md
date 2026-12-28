@@ -9,11 +9,12 @@
 - [x] Added the [linear references](ADR/0004-linear-reference-scenes.md) and tested force and clocks. All three slopes still fail endpoint drift on the first start.
 - [x] Checked [source excitation](EXCITATION-DESIGN.md) across the three starts. Command 5 is a no-contact control. Command 2 carries a material difference with unstable endpoints.
 - [x] Logged [full gait curves](PHASE-DESIGN.md) at 50 Hz. The largest drift before the first possible plate contact is 3.411 mm. Eleven pairs exceed 5 mm at least once and nine finish above it.
+- [x] [Crossed approaches and subsequent step sizes](RESTART.md). All 36 native hashes match. At fixed approach, 0/36 pairs exceed 5 mm at the second support comparison and 13/36 do at the endpoint. At fixed continuation step the corresponding counts are 8/36 and 19/36.
 
-## 29 December · distinguish approach error from subsequent amplification
+## 29 December · measure amplification through feedback
 
-- [ ] Freeze a paired restart comparison at the last full policy boundary before either trajectory can touch the plate. Compare both native histories continued at both step sizes, including the diagonal replays. Preserve motor and sensor delay state, posture, material memory and the exact policy phase. Reject a diagonal mismatch.
-- [ ] At the second loaded support and endpoint, compare the effect of exchanging the approach history with that of changing only the subsequent step. Report the interaction and a rigid control. Retain all starts, missing events and differences in support order. Avoid selecting a timing by endpoint score.
+- [ ] Freeze a comparison between live feedback and replay of the policy outputs recorded after the pre-contact snapshot. Use both donor steps, retain the motor loop, delay queues, clocks and the rigid control. Require exact native trajectories for each donor before interpreting any change.
+- [ ] Compare the paired XY paths through the second loaded support and the endpoint. Report command, motor and contact divergence, missing supports and changes of side order. Persistence under policy replay leaves the actuator and contact models to test separately.
 - [ ] Check whether the same mechanism explains command 2. Preserve 5 for body information and as a negative material control. Do not select simulator settings based on a learning score.
 
 ## 2 January 2027 · qualify a revised candidate

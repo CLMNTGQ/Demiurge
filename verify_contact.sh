@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 sha256sum --quiet -c SHA256SUMS.txt
-python -c 'assertions = __debug__; exit(0 if assertions else 1)'
+python -c 'import sys; sys.exit(0 if __debug__ else 1)'
 python impulses.py --assets "$assets" --out "$work"
 for win in native contact adjacent; do
     for arm in original refresh; do

@@ -1,0 +1,7 @@
+# Does sharing the entire approach prevent endpoint drift?
+
+28 December 2026 · Follow-up after [native gait curves](CONTACT.md) were known. The earlier [one-start study](APPROACH.md) used fixed restart times. This comparison uses each case's last common sensor boundary before either native plate contact. Use the archived pre_ms values without selection.
+
+Cross both histories (including independent settling at their native steps) with both continuation resolutions. Retain the actuator and solver state, delay queues, policy phase, command 6 and 67.5 g payload. Test both sampling schedules, three surfaces, three exposed starts, 18 cases. Replay each of the 72 paths in reversed suffix order and require both diagonal digests to match the archives in each case.
+
+Measure XY at 2,400 ms and at the first common tick containing or following all four second sustained plate onsets. Report missing onsets, support order and endpoint failures. Within each saved history, compare the two continuation steps. Within each common continuation step, compare the two histories. Keep both simple comparisons and the norm of the vector difference of differences. Report counts over 5 mm. A post-restart difference above 5 mm makes distinct approach histories unnecessary for that failure. A difference between histories under the same continuation also shows sensitivity to the approach. These effects may coexist. No attribution to a specific material, no optimization of the fork time and no change of acceptance rules.

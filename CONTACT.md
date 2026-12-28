@@ -4,6 +4,8 @@
 
 **Keep the current defaults and withhold the candidate trajectories.** All 18 native comparisons stay within 5 mm of one another before the first possible plate contact. Eleven cross that distance later. In two cases they recover before the endpoint. The 5 mm release criterion still applies at the endpoint. The intermediate comparison helps localize the error.
 
+The [paired restart test](RESTART.md) then held the entire approach fixed. Even with identical pre-contact states, 13/36 pairs finish more than 5 mm apart when only the subsequent integration step changes.
+
 ## Gait timing
 
 Command 6, 67.5 g, gap 7.9 mm. Compare steps of 2.5 and 1.25 ms after independent settling. Each motor schedule reuses three engineering starts across rigid, fast and slow supports. Repeated surfaces share an approach. These are engineering cases, with only three distinct starts.

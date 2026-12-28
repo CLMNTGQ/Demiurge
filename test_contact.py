@@ -122,3 +122,34 @@ class Contact(unittest.TestCase):
                 self.assertEqual(int(s['different_ticks'])==0,s['command']=='5')
                 if s['command']=='2':
                     self.assertIn(s['first_difference_ms'],('440','460'))
+
+    def test_paired_restart(self):
+        def table(name):
+            with (DATA.parent/name).open() as f:
+                return list(csv.DictReader(f))
+        rows,paths=table('restart.csv'),table('restart_paths.csv')
+        self.assertEqual(len(paths),72)
+        self.assertEqual(sum(r['event']=='end' for r in rows),18)
+        def key(r):
+            return r['seed'],r['sampling'],r['condition']
+        for r in rows:
+            group=[p for p in paths if key(p)==key(r)]
+            self.assertEqual(len(group),4)
+            self.assertEqual({(p['history_ms'],p['continuation_ms']) for p in group},
+                             set(product(('2.5','1.25'),repeat=2)))
+            t=r['event']
+            xy={ (p['history_ms'],p['continuation_ms']):[float(p[t+'_'+a+'_mm']) for a in 'xy']
+                 for p in group }
+            cc,cf,fc,ff=[xy[a,b] for a,b in product(('2.5','1.25'),repeat=2)]
+            for a,b,label in [(cc,ff,'native'),(cc,cf,'after_coarse_history'),(fc,ff,'after_fine_history'),
+                              (cc,fc,'history_at_coarse'),(cf,ff,'history_at_fine')]:
+                self.assertAlmostEqual(math.dist(a,b),float(r[label+'_mm']),delta=1e-6)
+            d=math.hypot(*(a+b-c-d for a,b,c,d in zip(cc,ff,cf,fc,strict=True)))
+            self.assertAlmostEqual(d,float(r['interaction_mm']),delta=1e-6)
+            if t=='second':
+                self.assertEqual(int(r['ms']),20*(1+int(max(float(p['second_ms']) for p in group)//20)))
+            for p in group:
+                if p['history_ms']==p['continuation_ms']:
+                    native=read(p['sampling']+'_native_trials')
+                    h=next(z['sha256'] for z in native if key(z)==key(p) and z['dt_ms']==p['history_ms'])
+                    self.assertEqual(p['sha256'],h)
