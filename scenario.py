@@ -42,7 +42,7 @@ def validate(cfg):
     """Reject ambiguous units, hidden changes to the decision clock and unhandled fields."""
     require(isinstance(cfg, dict) and set(cfg) == {
         "schema", "seed", "friction_index", "payload_kg", "physics_dt_s", "surfaces", "prefixes", "suffixes"
-    } and cfg["schema"] == "demiurge/scenario-1", "Invalid scenario schema")
+    } and cfg["schema"] in ("demiurge/scenario-1", "demiurge/scenario-2"), "Invalid scenario schema")
     require(cfg["friction_index"] in ("dof", "legacy"), "Choose the friction mapping explicitly")
     require(type(cfg["seed"]) is int and 0 <= cfg["seed"] < 2**32, "Invalid reset seed")
     require(number(cfg["payload_kg"]) and cfg["payload_kg"] >= 0, "Invalid payload")
@@ -57,6 +57,10 @@ def validate(cfg):
                 "Surface must declare rigid")
         if surface["rigid"]:
             require(len(surface) == 1, "Rigid surface cannot take plate parameters")
+        elif "linear_stiffness_N_m" in surface:
+            k = surface["linear_stiffness_N_m"]
+            require(cfg["schema"] == "demiurge/scenario-2" and len(surface)==2
+                    and type(k) is int and k in (900,1500), "Invalid linear reference")
         else:
             require(set(surface) in ({"rigid", "tau_s", "gap_m"},
                                      {"rigid", "tau_s", "gap_m", "rest_s"}), "Invalid surface fields")
@@ -115,16 +119,26 @@ def fork(robot, plan, suffixes):
     return branches
 
 
+def build_scene(cfg, i, assets):
+    validate(cfg)
+    world = cfg["surfaces"][i]
+    engine = DofIndexedDuck if cfg["friction_index"] == "dof" else Duck
+    robot = engine(assets, cfg["physics_dt_s"], rigid=world["rigid"])
+    options = dict(seed=cfg["seed"], payload=cfg["payload_kg"])
+    if "linear_stiffness_N_m" in world:
+        robot.m.jnt_stiffness[robot.m.joint("compression").id] = world["linear_stiffness_N_m"]
+        options.update(tau=None, gap=None)
+    elif not world["rigid"]:
+        options.update(tau=world["tau_s"],gap=world["gap_m"],rest=world.get("rest_s"))
+    return robot, options
+
+
 def generate(cfg, assets, folder):
     """Keep provenance, ground truth, future sensors and all summaries with the evaluator."""
     dt = cfg["physics_dt_s"]
     reports, branches, before_touch = [], {}, {}
-    engine = DofIndexedDuck if cfg["friction_index"] == "dof" else Duck
     for i, world in enumerate(cfg["surfaces"]):
-        robot = engine(assets, dt, rigid=world["rigid"])
-        options = dict(seed=cfg["seed"], payload=cfg["payload_kg"])
-        if not world["rigid"]:
-            options.update(tau=world["tau_s"], gap=world["gap_m"], rest=world.get("rest_s"))
+        robot, options = build_scene(cfg,i,assets)
         for j, plan in enumerate(cfg["prefixes"]):
             robot.reset(**options)
             launch = robot.snapshot()

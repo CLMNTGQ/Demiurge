@@ -55,3 +55,18 @@ The YAML file is evaluator configuration. Use the same settings on both sides of
 | `suffixes` | Unique command IDs 0–7 or `hold`. Every continuation lasts 70 ticks. |
 
 To replay the earlier controller, create a separate copy of the scenario with `friction_index: legacy`, repeat the commands in new output directories and compare against `results/scenario_legacy.csv`. No historical archive is overwritten.
+
+## Linear reference scenes · 28 December 2026
+
+[Version 2](ADR/0004-linear-reference-scenes.md) adds an explicit linear spring. The [example](scenarios/linear.yaml) compares 900 and 1,500 N/m against the original 1,100 N/m guide with both optional terms disabled. The original schema stays valid. For the engineering tests run the following after setup, with `assets` pointing to the verified asset directory.
+
+```bash
+work=$(mktemp -d)
+python scenario.py scenarios/linear.yaml --assets "$assets" --dt .0025 --out "$work/coarse"
+python scenario.py scenarios/linear.yaml --assets "$assets" --dt .00125 --out "$work/fine"
+python compare_runs.py "$work/coarse" "$work/fine" --out "$work/inspection"
+cat "$work/inspection/drift.csv"
+bash verify_contact.sh "$assets"
+```
+
+[Contact and reference results](CONTACT.md) · [Phase protocol](PHASE-DESIGN.md) · [Excitation protocol](EXCITATION-DESIGN.md)

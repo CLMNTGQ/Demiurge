@@ -1,0 +1,12 @@
+schema: demiurge/scenario-2
+friction_index: dof
+seed: 20261222
+payload_kg: 0.0675
+physics_dt_s: 0.0025
+surfaces:
+  - {rigid: false, linear_stiffness_N_m: 900}
+  - {rigid: false, tau_s: null, gap_m: null}
+  - {rigid: false, linear_stiffness_N_m: 1500}
+prefixes:
+  - [[6, 50]]
+suffixes: [6]

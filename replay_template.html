@@ -64,7 +64,7 @@ const data=__TRACE_DATA__;
 const el=id=>document.getElementById(id);
 const colors=['#c3a5ff','#ffb45c'];
 function options(id,labels){labels.forEach((v,i)=>el(id).add(new Option(v,i)))}
-options('world',data.surfaces.map((s,i)=>s.rigid?'Rigid ground':(s.tau_s===null?'Spring':'Plate · '+(s.tau_s*1000)+' ms relaxation')+' (#'+(i+1)+')'));
+options('world',data.surfaces.map((s,i)=>s.rigid?'Rigid ground':(s.linear_stiffness_N_m?s.linear_stiffness_N_m+' N/m':s.tau_s===null?'Spring':'Plate · '+(s.tau_s*1000)+' ms relaxation')+' (#'+(i+1)+')'));
 function nameOf(c){
  if(c==='hold')return 'Hold';
  const [vx,vy,w]=data.twists[c];

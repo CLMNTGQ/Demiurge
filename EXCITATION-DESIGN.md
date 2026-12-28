@@ -1,0 +1,5 @@
+# Does each reference command actually load the material?
+
+27–28 December 2026 · Engineering only. The first screen used seed 20261222. After observing the missing contact for command 5 and drift for 2, repeat on both other already exposed starts (62027101 and 62027102). No study targets or new families. Original force timing, corrected DOF mapping, 120 ticks with commands 5, 2 and 6. Use 0 g with rigid, 35 g with linear 900 and 95 g with linear 1500. For each mass compare fast and slow supports at 7.9 mm as well. Independently settle at 2.5 and 1.25 ms. Replay each trace in reverse command order.
+
+Record first touch separately from sustained loading and the first differing 50 Hz sensor sample across paired supports. Reject pre-contact differences. Count walks with no plate contact, exact sensor matches and endpoint discrepancies above 5 mm. A difference cannot establish identification. Screen slope and clock accuracy separately using 67.5 g and command 6 on the first start. No qualification based on a single criterion.

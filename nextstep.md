@@ -1,14 +1,22 @@
-# Démiurge engineering next steps · 27 December 2026
+# Démiurge engineering next steps · 28 December 2026
 
-**Release on hold.** The [latest screen](REFRESH.md) passes five of nine comparisons. Dates are proposed reviews. A failed prerequisite postpones dependent work. Preserve versioned replay for every failed candidate.
+**Release on hold.** The [contact experiments](CONTACT.md) rule out the proposed 10 ms refinement as a sufficient repair. All starts remain exposed. Dates are conditional review points.
 
-## 29 December · trace the contact discrepancy
+## Completed
 
-- [ ] Fork the 460–465 and 465–470 ms windows after the motor update. Hold motor inputs fixed. Log right-foot normal and tangential impulses in a common frame, opposite-foot load, slip and pelvis velocity. Compare intact, normal-only and disabled right contact on private copies. Report coupled changes.
-- [ ] Refine the intact 460–470 ms window alone, resume native feedback to 2,400 ms and compare against a neighbouring window. Reject a local repair that leaves endpoint failures.
-- [ ] Version the [scenario schema](scenario.py) and [scene builder](crossing.py) to support the [planned](environment.yaml) 900 and 1,500 N/m linear references alongside legacy 1,100 N/m behaviour. Verify force versus displacement with memory and extra spring disabled before source collection.
+- [x] Replayed fixed-motor intervals and logged coupled loads, slip and velocity. Verified exact replay, including the original native hashes.
+- [x] Compared both motor schedules and the adjacent window in 108 full walks. All six conditions failed the nine-case screen.
+- [x] Added the [linear references](ADR/0004-linear-reference-scenes.md) and tested force and clocks. All three slopes still fail endpoint drift on the first start.
+- [x] Checked [source excitation](EXCITATION-DESIGN.md) across the three starts. Command 5 is a no-contact control. Command 2 carries a material difference with unstable endpoints.
+- [x] Logged [full gait curves](PHASE-DESIGN.md) at 50 Hz. The largest drift before the first possible plate contact is 3.411 mm. Eleven pairs exceed 5 mm at least once and nine finish above it.
 
-## 2 January 2027 · qualify the candidate
+## 29 December · distinguish approach error from subsequent amplification
+
+- [ ] Freeze a paired restart comparison at the last full policy boundary before either trajectory can touch the plate. Compare both native histories continued at both step sizes, including the diagonal replays. Preserve motor and sensor delay state, posture, material memory and the exact policy phase. Reject a diagonal mismatch.
+- [ ] At the second loaded support and endpoint, compare the effect of exchanging the approach history with that of changing only the subsequent step. Report the interaction and a rigid control. Retain all starts, missing events and differences in support order. Avoid selecting a timing by endpoint score.
+- [ ] Check whether the same mechanism explains command 2. Preserve 5 for body information and as a negative material control. Do not select simulator settings based on a learning score.
+
+## 2 January 2027 · qualify a revised candidate
 
 - [ ] Repeat all three starts and three surfaces with independent settling at 2.5 and 1.25 ms. Require 9/9 under the [original criteria](REFRESH-DESIGN.md), including identical first two support sides in order, onset differences ≤20 ms, peak compression difference ≤0.5 mm, endpoint XY drift ≤5 mm and vertical alignment ≥0.5.
 - [ ] Verify exact fixed-step replay, reversed order, delay queues, 200 Hz motor and 50 Hz policy clocks and pre-contact equality. After a full pass, audit 216 branch pairs and independent starts. Record label disagreements even inside XY tolerance.
