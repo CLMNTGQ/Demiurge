@@ -6,6 +6,7 @@
 
 - [x] [Verified the horizontal guide](fixtures/README.md) against an independent implementation. All 140 configurations pass. These fixtures have no walking policy, foot contacts or robot release authority.
 - [x] [Extended the coupling grid](fixtures/COUPLING.md) to secondary masses 0.30, 0.45 and 0.60 kg and link stiffness 70, 95 and 120 N/m. All 315 coupled cases pass the original criteria, including the previous 35. The center reproduces exactly.
+- [x] [Locked and mobile link](mode_test/README.md) passed 280 cases, 28 controls and the overlap check. Keep all diagnostic data outside the sensor interface.
 - [ ] **2 January 2027.** Preserve the fixture manifest for independent offline checks. Continue the walking perturbation work separately. The guide has no walking release authority.
 
 ## Completed

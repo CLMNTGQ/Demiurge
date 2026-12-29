@@ -1,0 +1,35 @@
+{
+  "assets": [],
+  "cases": 280,
+  "controls": 28,
+  "inputs": {
+    "../fixtures/oscillator.py": "7575b08e84097f85a8a901c21258bb7da66f5d37c2e3eac1d69042ad496621be",
+    "../fixtures/results/samples.csv": "d95d00a61db4c621ce5511cefad54e1a69530a4544070400d6bf16915f5d92c0",
+    "DESIGN.md": "41bfa48c1f07eac899145286aa322ed56f4a598bece2e044fac8a87848cf8178",
+    "modes.py": "3e3bf4442613df7283156e38534588a47b7dd390e783e41f85c6030b972d6b80"
+  },
+  "launch": "zero state except v in m/s",
+  "mujoco": "3.10.0",
+  "numpy": "2.3.5",
+  "old_rows": 875,
+  "original_match": true,
+  "outputs": {
+    "cases.csv": "77b94c7848db11cb629a5f7b9394b3990cfa84e25c32ce9dc4acbe7a56be79b2",
+    "contrasts.csv": "d5d8c58ecc289220b1ead6b134765e68dca7cb6c46a01e40bde13b2e2963fd99",
+    "controls.csv": "bf10a3765e896c038647d7d331bbcb998837efc6f28b3299b9e7297982633ce4",
+    "samples.csv": "0dc9f67c87c36b4ab5c41e99adad8c66d0a6cfa77e8b95e39093f52caf5bbd3b"
+  },
+  "passed": 280,
+  "python": "3.12.16",
+  "random_streams": [],
+  "reference_us": 62.5,
+  "reversed": 560,
+  "sample_ms": 20,
+  "schema": "demiurge/grounded-link-1",
+  "scope": "exposed engineering grid, evaluator only",
+  "steps_us": [
+    250,
+    125
+  ],
+  "x": "primary displacement in mm after each tick"
+}

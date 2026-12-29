@@ -11,4 +11,4 @@ Separate the physical effects of foot contact and floor recovery from numerical 
 
 ## Current status
 
-All 140 [controlled guide cases](fixtures/README.md) and 280 additional coupling cases pass numerical checks. **Walking validation remains open.** Endpoint drift can exceed 5 mm even on [continuous rigid ground](LATERAL-SEAM.md).
+All 280 [locked and mobile guide cases](mode_test/README.md) pass numerical checks. **Walking validation remains open.** Endpoint drift can exceed 5 mm on [continuous rigid ground](LATERAL-SEAM.md).
