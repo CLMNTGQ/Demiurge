@@ -1,0 +1,73 @@
+{
+  "access": "engineering only",
+  "arms_ms": {
+    "-1": "full alternate",
+    "-2": "native",
+    "0..400": "single switch every 20 ms, one per branch"
+  },
+  "assets": {
+    "bam.tar.gz": "46fb7ecf4b4fe254f24b6bd6cc886b698739a2ac35f07192c0dbd22355185bf6",
+    "microduck_rl.tar.gz": "328f43d26fb426e97a81d6445f0582adb652260d1f0c0503830be99706f83a0b",
+    "velstand.onnx": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a"
+  },
+  "clocks": {
+    "end_ms": 2400,
+    "motor_hz": 200,
+    "policy_hz": 50,
+    "steps_ms": [
+      0.625,
+      0.3125
+    ]
+  },
+  "commands": [
+    2,
+    5,
+    6
+  ],
+  "delay": "seeded at reset, retained through settlement, lag in 3..6 motor updates",
+  "displacement": "altered minus native, launch frame, mm",
+  "inputs": {
+    "bench.py": "308497aecf368059872d5be2a36e6ba4e71d15db0bd999d6826ff0a578515ebe",
+    "crossing.py": "e09b2f82d9810bb99395f997e059f22433b39d659e38ee71198f37fef0cd9c77",
+    "crossing_assets.py": "35dff30269a6dcfdb24f317449737a588820eca7818216ede0b65f729be8c2f5",
+    "crossing_check.py": "3913458542852bdc34714cd7e41d92ffce85ca43cccdf2c4e28ebe537709194e",
+    "environment.yaml": "5cb8db7eea9f291dc0ca886909a7b9d28fc484243aeaf36df232265c1bb55641",
+    "friction_index.py": "b6aeee0174d2fe811f900733ed1327e8544bb1b21583d88c9fe80290e5407df9",
+    "local14.py": "a6784653ff385349140d8d57e1917c9356e3f82feb12707f891fb8549b6e1035",
+    "propagation/DESIGN.md": "5c1a94dd9e6b6556f829c8ff858438b27411c1a198165dc9112eecccb60a19d9",
+    "propagation/report.py": "c92e06b05e802d9542c315d4467da8c9271e05386c62e5db7a450a4afcd6c719",
+    "propagation/walk.py": "28a6d8d7aea7f30b41d2dbbea3f4a01a2bb0b22e73d79e91550fe099cdfbaf73",
+    "requirements-crossing.txt": "d91b6d751ab6ca13c36c052ba69d9fdf1b791ea7afb8c99a3b8de2fe3cb30771",
+    "requirements.txt": "bfb7a24743ed849fd48e5c2b559aa5343983be83d29641620d3e7f1ec4d680f0",
+    "results/launch_grid/runs.csv": "4faaacbb23a6209fca04b98374ca3d96820168423923a80a5f5192884d5c55a8",
+    "results/local14/paths.csv": "ddef6f376c7e066c7265914cec40a65bb66c7ed3dd8175481eabe2ff7f05bd14",
+    "results/refresh_screen.csv": "9fc31a86dc075da48b675ec5619c05f62d77e7ddcbbd2a7eaa93666b549dc2e6"
+  },
+  "native_hash_matches": 36,
+  "outputs": {
+    "groups.csv": "4a2ed588a0d16a2c34c4891c31e6dae9fd01826517eddf907dd15bbb7aa01b69",
+    "pairs.csv": "749ca4f365990a28ed7e3a1af5f8f27e317f2ffaa42a5dd3e29cd50a6b05006a",
+    "paths_2.csv": "e0cbe8dbb6840b8f7f914552f8841427b34f270179ae0e7b507d980729bcfcb6",
+    "paths_5.csv": "a0517e986481b594b5aa0cea63bf43b7197bb04c97eba155c529afcfc4686329",
+    "paths_6.csv": "b549b875818342f3eea9e13f25a7e66cb6c871cb230496da245f648caa067af8",
+    "samples_2.csv": "10982ffd6f74498d1d4b80c55aa2ebe949fa0b9ca2d18f95be93a4be6c5db2e6",
+    "samples_5.csv": "4d763ca3f2fb5208eacde52fbba41217459f37328aab94f88fd6bdbcdba80973",
+    "samples_6.csv": "77161f4169484c42e981c713367995331e330696525128d44c7bdb15b7f1686b"
+  },
+  "paths": 828,
+  "payload_g": 67.5,
+  "plates_tau_s": {
+    "fast": 0.08,
+    "slow": 0.8
+  },
+  "public": "120 post-update readings of 20 components, replay checks only",
+  "reset": "native settlement, complete clone per branch",
+  "schema": "demiurge/interval-propagation-1",
+  "starts": [
+    20261222,
+    62027101,
+    62027102
+  ],
+  "switched": 756,
+  "switched_above_5": 58
+}

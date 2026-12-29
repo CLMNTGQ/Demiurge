@@ -2,7 +2,7 @@
 
 [Controlled oscillators and independent numerical verification](fixtures/README.md)
 
-[Continuous rigid ground](LATERAL-SEAM.md) · [Local contact and friction comparison](LOCAL14.md) · [Qualification plan](nextstep.md)
+[One-interval propagation](propagation/README.md) · [Continuous rigid ground](LATERAL-SEAM.md) · [Local contact and friction comparison](LOCAL14.md) · [Qualification plan](nextstep.md)
 
 [Scenario runner and replay viewer](SCENARIOS.md) · [Simulator specification](docs/MicroDuck-Specification.pdf) · [Reference parameters](environment.yaml)
 

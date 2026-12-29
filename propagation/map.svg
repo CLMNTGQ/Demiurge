@@ -1,0 +1,936 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1116" viewBox="0 0 1120 1116" role="img">
+<title>Endpoint displacement after one switched motor interval</title>
+<desc>Each cell measures XY drift after 2.4 seconds in mm for one time, settlement, command, grid and surface. Warm colors exceed 5 mm.</desc>
+<rect width="1120" height="1116" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#192d3a">
+<text x="26" y="38" text-anchor="start" font-size="27" font-weight="700">Which 5 ms intervals change the endpoint?</text>
+<text x="26" y="65" text-anchor="start" font-size="16" font-weight="400">XY drift after 2.4 s relative to a native walk from the same launch. Each cell represents one switched interval.</text>
+<rect x="27" y="87" width="23" height="16" rx="2" fill="#e7eef1"><title></title></rect>
+<text x="58" y="101" text-anchor="start" font-size="14" font-weight="400">≤1 mm</text>
+<rect x="182" y="87" width="23" height="16" rx="2" fill="#a2c3d0"><title></title></rect>
+<text x="213" y="101" text-anchor="start" font-size="14" font-weight="400">1–5 mm</text>
+<rect x="337" y="87" width="23" height="16" rx="2" fill="#f5bf63"><title></title></rect>
+<text x="368" y="101" text-anchor="start" font-size="14" font-weight="400">&gt;5–10 mm</text>
+<rect x="492" y="87" width="23" height="16" rx="2" fill="#d3613a"><title></title></rect>
+<text x="523" y="101" text-anchor="start" font-size="14" font-weight="400">&gt;10–20 mm</text>
+<rect x="647" y="87" width="23" height="16" rx="2" fill="#802847"><title></title></rect>
+<text x="678" y="101" text-anchor="start" font-size="14" font-weight="400">&gt;20 mm</text>
+<text x="22" y="145" text-anchor="start" font-size="14" font-weight="700">Start</text>
+<text x="122" y="145" text-anchor="start" font-size="14" font-weight="700">Native ms</text>
+<text x="208" y="145" text-anchor="start" font-size="14" font-weight="700">Plate</text>
+<text x="602" y="130" text-anchor="middle" font-size="14" font-weight="700">Start of altered interval (ms)</text>
+<text x="285" y="149" text-anchor="middle" font-size="13" font-weight="400">0</text>
+<text x="347" y="149" text-anchor="middle" font-size="13" font-weight="400">40</text>
+<text x="409" y="149" text-anchor="middle" font-size="13" font-weight="400">80</text>
+<text x="471" y="149" text-anchor="middle" font-size="13" font-weight="400">120</text>
+<text x="533" y="149" text-anchor="middle" font-size="13" font-weight="400">160</text>
+<text x="595" y="149" text-anchor="middle" font-size="13" font-weight="400">200</text>
+<text x="657" y="149" text-anchor="middle" font-size="13" font-weight="400">240</text>
+<text x="719" y="149" text-anchor="middle" font-size="13" font-weight="400">280</text>
+<text x="781" y="149" text-anchor="middle" font-size="13" font-weight="400">320</text>
+<text x="843" y="149" text-anchor="middle" font-size="13" font-weight="400">360</text>
+<text x="905" y="149" text-anchor="middle" font-size="13" font-weight="400">400</text>
+<text x="977" y="145" text-anchor="middle" font-size="14" font-weight="700">&gt;5 mm</text>
+<text x="1060" y="145" text-anchor="middle" font-size="14" font-weight="700">Max mm</text>
+<rect x="16" y="160" width="1084" height="28" rx="2" fill="#edf3f5"><title></title></rect>
+<text x="26" y="180" text-anchor="start" font-size="16" font-weight="700">Command 2  ·  Arc</text>
+<text x="1088" y="180" text-anchor="end" font-size="15" font-weight="700">13 / 252 above 5 mm</text>
+<text x="22" y="239" text-anchor="start" font-size="14" font-weight="700">20261222</text>
+<text x="153" y="218" text-anchor="middle" font-size="14" font-weight="400">0.625</text>
+<text x="208" y="208" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 2.1546 mm</title></rect>
+<rect x="302" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 2.4270 mm</title></rect>
+<rect x="333" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 1.4037 mm</title></rect>
+<rect x="364" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 2.2085 mm</title></rect>
+<rect x="395" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 4.6569 mm</title></rect>
+<rect x="426" y="194" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.5667 mm</title></rect>
+<rect x="457" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.3502 mm</title></rect>
+<rect x="488" y="194" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.9291 mm</title></rect>
+<rect x="519" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 3.8628 mm</title></rect>
+<rect x="550" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 3.2046 mm</title></rect>
+<rect x="581" y="194" width="29" height="19" rx="2" fill="#f5bf63"><title>200 ms, 5.0244 mm</title></rect>
+<rect x="612" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 3.9032 mm</title></rect>
+<rect x="643" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 2.4590 mm</title></rect>
+<rect x="674" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 2.2370 mm</title></rect>
+<rect x="705" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 3.4197 mm</title></rect>
+<rect x="736" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 1.4232 mm</title></rect>
+<rect x="767" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 1.3264 mm</title></rect>
+<rect x="798" y="194" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.7764 mm</title></rect>
+<rect x="829" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.8701 mm</title></rect>
+<rect x="860" y="194" width="29" height="19" rx="2" fill="#f5bf63"><title>380 ms, 5.8323 mm</title></rect>
+<rect x="891" y="194" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 2.1088 mm</title></rect>
+<text x="977" y="208" text-anchor="middle" font-size="14" font-weight="400">2</text>
+<text x="1060" y="208" text-anchor="middle" font-size="14" font-weight="400">5.83</text>
+<text x="208" y="229" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 2.0666 mm</title></rect>
+<rect x="302" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 3.9523 mm</title></rect>
+<rect x="333" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 3.5072 mm</title></rect>
+<rect x="364" y="215" width="29" height="19" rx="2" fill="#f5bf63"><title>60 ms, 5.2712 mm</title></rect>
+<rect x="395" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 3.9331 mm</title></rect>
+<rect x="426" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.8433 mm</title></rect>
+<rect x="457" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 2.3760 mm</title></rect>
+<rect x="488" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 4.7580 mm</title></rect>
+<rect x="519" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 1.7248 mm</title></rect>
+<rect x="550" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 2.4016 mm</title></rect>
+<rect x="581" y="215" width="29" height="19" rx="2" fill="#f5bf63"><title>200 ms, 6.3984 mm</title></rect>
+<rect x="612" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 4.8420 mm</title></rect>
+<rect x="643" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 3.0690 mm</title></rect>
+<rect x="674" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 3.7869 mm</title></rect>
+<rect x="705" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 4.5664 mm</title></rect>
+<rect x="736" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 3.2614 mm</title></rect>
+<rect x="767" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 2.4443 mm</title></rect>
+<rect x="798" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 1.2916 mm</title></rect>
+<rect x="829" y="215" width="29" height="19" rx="2" fill="#f5bf63"><title>360 ms, 5.3649 mm</title></rect>
+<rect x="860" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 1.5548 mm</title></rect>
+<rect x="891" y="215" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 4.1591 mm</title></rect>
+<text x="977" y="229" text-anchor="middle" font-size="14" font-weight="400">3</text>
+<text x="1060" y="229" text-anchor="middle" font-size="14" font-weight="400">6.40</text>
+<text x="153" y="260" text-anchor="middle" font-size="14" font-weight="400">0.3125</text>
+<text x="208" y="250" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.6098 mm</title></rect>
+<rect x="302" y="236" width="29" height="19" rx="2" fill="#f5bf63"><title>20 ms, 6.2147 mm</title></rect>
+<rect x="333" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.4668 mm</title></rect>
+<rect x="364" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 2.8226 mm</title></rect>
+<rect x="395" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.5670 mm</title></rect>
+<rect x="426" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.7440 mm</title></rect>
+<rect x="457" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 4.8924 mm</title></rect>
+<rect x="488" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 3.8703 mm</title></rect>
+<rect x="519" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 2.1319 mm</title></rect>
+<rect x="550" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 3.0748 mm</title></rect>
+<rect x="581" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 2.2455 mm</title></rect>
+<rect x="612" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.8394 mm</title></rect>
+<rect x="643" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 3.0747 mm</title></rect>
+<rect x="674" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 3.7097 mm</title></rect>
+<rect x="705" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.7779 mm</title></rect>
+<rect x="736" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.6457 mm</title></rect>
+<rect x="767" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.5062 mm</title></rect>
+<rect x="798" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.4771 mm</title></rect>
+<rect x="829" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.3646 mm</title></rect>
+<rect x="860" y="236" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 1.5279 mm</title></rect>
+<rect x="891" y="236" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.7071 mm</title></rect>
+<text x="977" y="250" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="1060" y="250" text-anchor="middle" font-size="14" font-weight="400">6.21</text>
+<text x="208" y="271" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 1.8468 mm</title></rect>
+<rect x="302" y="257" width="29" height="19" rx="2" fill="#d3613a"><title>20 ms, 10.3948 mm</title></rect>
+<rect x="333" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 3.2871 mm</title></rect>
+<rect x="364" y="257" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.7952 mm</title></rect>
+<rect x="395" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 1.8382 mm</title></rect>
+<rect x="426" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.7674 mm</title></rect>
+<rect x="457" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.2726 mm</title></rect>
+<rect x="488" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 2.0358 mm</title></rect>
+<rect x="519" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 1.3502 mm</title></rect>
+<rect x="550" y="257" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.6980 mm</title></rect>
+<rect x="581" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 1.2573 mm</title></rect>
+<rect x="612" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 3.0840 mm</title></rect>
+<rect x="643" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 1.8838 mm</title></rect>
+<rect x="674" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 2.1071 mm</title></rect>
+<rect x="705" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 1.0635 mm</title></rect>
+<rect x="736" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 1.3700 mm</title></rect>
+<rect x="767" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 1.8638 mm</title></rect>
+<rect x="798" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 1.5534 mm</title></rect>
+<rect x="829" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 2.4927 mm</title></rect>
+<rect x="860" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 1.4848 mm</title></rect>
+<rect x="891" y="257" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.3395 mm</title></rect>
+<text x="977" y="271" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="1060" y="271" text-anchor="middle" font-size="14" font-weight="400">10.39</text>
+<text x="22" y="328" text-anchor="start" font-size="14" font-weight="700">62027101</text>
+<text x="153" y="307" text-anchor="middle" font-size="14" font-weight="400">0.625</text>
+<text x="208" y="297" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 1.6953 mm</title></rect>
+<rect x="302" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 1.6341 mm</title></rect>
+<rect x="333" y="283" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.3318 mm</title></rect>
+<rect x="364" y="283" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.8162 mm</title></rect>
+<rect x="395" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 2.1943 mm</title></rect>
+<rect x="426" y="283" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.6875 mm</title></rect>
+<rect x="457" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 2.4477 mm</title></rect>
+<rect x="488" y="283" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.9195 mm</title></rect>
+<rect x="519" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 2.2172 mm</title></rect>
+<rect x="550" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 3.6066 mm</title></rect>
+<rect x="581" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 2.2315 mm</title></rect>
+<rect x="612" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 2.2704 mm</title></rect>
+<rect x="643" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 2.3581 mm</title></rect>
+<rect x="674" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 2.6542 mm</title></rect>
+<rect x="705" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 2.7381 mm</title></rect>
+<rect x="736" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 2.8604 mm</title></rect>
+<rect x="767" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 3.3770 mm</title></rect>
+<rect x="798" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 2.1401 mm</title></rect>
+<rect x="829" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.5649 mm</title></rect>
+<rect x="860" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 1.2201 mm</title></rect>
+<rect x="891" y="283" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.8779 mm</title></rect>
+<text x="977" y="297" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="297" text-anchor="middle" font-size="14" font-weight="400">3.61</text>
+<text x="208" y="318" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="304" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.7500 mm</title></rect>
+<rect x="302" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 1.2551 mm</title></rect>
+<rect x="333" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 1.1557 mm</title></rect>
+<rect x="364" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 3.2260 mm</title></rect>
+<rect x="395" y="304" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.9512 mm</title></rect>
+<rect x="426" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.4224 mm</title></rect>
+<rect x="457" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 2.3077 mm</title></rect>
+<rect x="488" y="304" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.3901 mm</title></rect>
+<rect x="519" y="304" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.8252 mm</title></rect>
+<rect x="550" y="304" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.9555 mm</title></rect>
+<rect x="581" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 1.1302 mm</title></rect>
+<rect x="612" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 1.5485 mm</title></rect>
+<rect x="643" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 2.2538 mm</title></rect>
+<rect x="674" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 2.8426 mm</title></rect>
+<rect x="705" y="304" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.7200 mm</title></rect>
+<rect x="736" y="304" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.7925 mm</title></rect>
+<rect x="767" y="304" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.3318 mm</title></rect>
+<rect x="798" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 1.8342 mm</title></rect>
+<rect x="829" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.4497 mm</title></rect>
+<rect x="860" y="304" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 1.0192 mm</title></rect>
+<rect x="891" y="304" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.6182 mm</title></rect>
+<text x="977" y="318" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="318" text-anchor="middle" font-size="14" font-weight="400">3.23</text>
+<text x="153" y="349" text-anchor="middle" font-size="14" font-weight="400">0.3125</text>
+<text x="208" y="339" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.8666 mm</title></rect>
+<rect x="302" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.1466 mm</title></rect>
+<rect x="333" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.4154 mm</title></rect>
+<rect x="364" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.3747 mm</title></rect>
+<rect x="395" y="325" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 1.4331 mm</title></rect>
+<rect x="426" y="325" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.3641 mm</title></rect>
+<rect x="457" y="325" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.0079 mm</title></rect>
+<rect x="488" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.8739 mm</title></rect>
+<rect x="519" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.5386 mm</title></rect>
+<rect x="550" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.4846 mm</title></rect>
+<rect x="581" y="325" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 1.4606 mm</title></rect>
+<rect x="612" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.3144 mm</title></rect>
+<rect x="643" y="325" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 1.7636 mm</title></rect>
+<rect x="674" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.3329 mm</title></rect>
+<rect x="705" y="325" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 1.2306 mm</title></rect>
+<rect x="736" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.7535 mm</title></rect>
+<rect x="767" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.7852 mm</title></rect>
+<rect x="798" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.5756 mm</title></rect>
+<rect x="829" y="325" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.0822 mm</title></rect>
+<rect x="860" y="325" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 1.8895 mm</title></rect>
+<rect x="891" y="325" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.6501 mm</title></rect>
+<text x="977" y="339" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="339" text-anchor="middle" font-size="14" font-weight="400">1.89</text>
+<text x="208" y="360" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 1.7842 mm</title></rect>
+<rect x="302" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 1.8392 mm</title></rect>
+<rect x="333" y="346" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.2902 mm</title></rect>
+<rect x="364" y="346" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.7742 mm</title></rect>
+<rect x="395" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 2.5094 mm</title></rect>
+<rect x="426" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.8262 mm</title></rect>
+<rect x="457" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.1372 mm</title></rect>
+<rect x="488" y="346" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.5910 mm</title></rect>
+<rect x="519" y="346" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.3936 mm</title></rect>
+<rect x="550" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 2.9169 mm</title></rect>
+<rect x="581" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 2.9335 mm</title></rect>
+<rect x="612" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 3.1306 mm</title></rect>
+<rect x="643" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 3.0307 mm</title></rect>
+<rect x="674" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 2.8692 mm</title></rect>
+<rect x="705" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 3.3612 mm</title></rect>
+<rect x="736" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 2.6577 mm</title></rect>
+<rect x="767" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 1.1198 mm</title></rect>
+<rect x="798" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 1.3543 mm</title></rect>
+<rect x="829" y="346" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.4818 mm</title></rect>
+<rect x="860" y="346" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 3.3965 mm</title></rect>
+<rect x="891" y="346" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.7528 mm</title></rect>
+<text x="977" y="360" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="360" text-anchor="middle" font-size="14" font-weight="400">3.40</text>
+<text x="22" y="417" text-anchor="start" font-size="14" font-weight="700">62027102</text>
+<text x="153" y="396" text-anchor="middle" font-size="14" font-weight="400">0.625</text>
+<text x="208" y="386" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="372" width="29" height="19" rx="2" fill="#f5bf63"><title>0 ms, 9.3878 mm</title></rect>
+<rect x="302" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 2.6522 mm</title></rect>
+<rect x="333" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 3.0129 mm</title></rect>
+<rect x="364" y="372" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.6471 mm</title></rect>
+<rect x="395" y="372" width="29" height="19" rx="2" fill="#f5bf63"><title>80 ms, 8.4344 mm</title></rect>
+<rect x="426" y="372" width="29" height="19" rx="2" fill="#f5bf63"><title>100 ms, 7.9591 mm</title></rect>
+<rect x="457" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 2.1854 mm</title></rect>
+<rect x="488" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 2.4339 mm</title></rect>
+<rect x="519" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 1.8024 mm</title></rect>
+<rect x="550" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 1.9321 mm</title></rect>
+<rect x="581" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 4.7598 mm</title></rect>
+<rect x="612" y="372" width="29" height="19" rx="2" fill="#f5bf63"><title>220 ms, 7.0878 mm</title></rect>
+<rect x="643" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 4.2117 mm</title></rect>
+<rect x="674" y="372" width="29" height="19" rx="2" fill="#f5bf63"><title>260 ms, 7.1048 mm</title></rect>
+<rect x="705" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 2.7694 mm</title></rect>
+<rect x="736" y="372" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.3299 mm</title></rect>
+<rect x="767" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 1.7656 mm</title></rect>
+<rect x="798" y="372" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.6829 mm</title></rect>
+<rect x="829" y="372" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.1526 mm</title></rect>
+<rect x="860" y="372" width="29" height="19" rx="2" fill="#f5bf63"><title>380 ms, 5.7532 mm</title></rect>
+<rect x="891" y="372" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 4.7238 mm</title></rect>
+<text x="977" y="386" text-anchor="middle" font-size="14" font-weight="400">6</text>
+<text x="1060" y="386" text-anchor="middle" font-size="14" font-weight="400">9.39</text>
+<text x="208" y="407" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 1.8303 mm</title></rect>
+<rect x="302" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.8031 mm</title></rect>
+<rect x="333" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 3.1368 mm</title></rect>
+<rect x="364" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 1.3223 mm</title></rect>
+<rect x="395" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 1.4336 mm</title></rect>
+<rect x="426" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.5877 mm</title></rect>
+<rect x="457" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.4073 mm</title></rect>
+<rect x="488" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.6740 mm</title></rect>
+<rect x="519" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.5235 mm</title></rect>
+<rect x="550" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 1.8427 mm</title></rect>
+<rect x="581" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.8774 mm</title></rect>
+<rect x="612" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.5135 mm</title></rect>
+<rect x="643" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.3089 mm</title></rect>
+<rect x="674" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 1.7733 mm</title></rect>
+<rect x="705" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 2.5322 mm</title></rect>
+<rect x="736" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.9454 mm</title></rect>
+<rect x="767" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.4151 mm</title></rect>
+<rect x="798" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.4800 mm</title></rect>
+<rect x="829" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.2198 mm</title></rect>
+<rect x="860" y="393" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.5885 mm</title></rect>
+<rect x="891" y="393" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.1021 mm</title></rect>
+<text x="977" y="407" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="407" text-anchor="middle" font-size="14" font-weight="400">3.14</text>
+<text x="153" y="438" text-anchor="middle" font-size="14" font-weight="400">0.3125</text>
+<text x="208" y="428" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 1.0465 mm</title></rect>
+<rect x="302" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.6504 mm</title></rect>
+<rect x="333" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 1.6261 mm</title></rect>
+<rect x="364" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.4417 mm</title></rect>
+<rect x="395" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.7990 mm</title></rect>
+<rect x="426" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.5029 mm</title></rect>
+<rect x="457" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.1133 mm</title></rect>
+<rect x="488" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.9521 mm</title></rect>
+<rect x="519" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 1.3487 mm</title></rect>
+<rect x="550" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 1.3761 mm</title></rect>
+<rect x="581" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 1.3477 mm</title></rect>
+<rect x="612" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.7673 mm</title></rect>
+<rect x="643" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.6555 mm</title></rect>
+<rect x="674" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.2807 mm</title></rect>
+<rect x="705" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.9653 mm</title></rect>
+<rect x="736" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 4.0884 mm</title></rect>
+<rect x="767" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 1.7142 mm</title></rect>
+<rect x="798" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 1.9459 mm</title></rect>
+<rect x="829" y="414" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.3261 mm</title></rect>
+<rect x="860" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 2.0865 mm</title></rect>
+<rect x="891" y="414" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.6732 mm</title></rect>
+<text x="977" y="428" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="428" text-anchor="middle" font-size="14" font-weight="400">4.09</text>
+<text x="208" y="449" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 1.4763 mm</title></rect>
+<rect x="302" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 2.6044 mm</title></rect>
+<rect x="333" y="435" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.3450 mm</title></rect>
+<rect x="364" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 1.9916 mm</title></rect>
+<rect x="395" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 2.2513 mm</title></rect>
+<rect x="426" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.4935 mm</title></rect>
+<rect x="457" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.9717 mm</title></rect>
+<rect x="488" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 1.2758 mm</title></rect>
+<rect x="519" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 1.1012 mm</title></rect>
+<rect x="550" y="435" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.9780 mm</title></rect>
+<rect x="581" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 1.0240 mm</title></rect>
+<rect x="612" y="435" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.3611 mm</title></rect>
+<rect x="643" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 1.6085 mm</title></rect>
+<rect x="674" y="435" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.7328 mm</title></rect>
+<rect x="705" y="435" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.7363 mm</title></rect>
+<rect x="736" y="435" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.7200 mm</title></rect>
+<rect x="767" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 1.8063 mm</title></rect>
+<rect x="798" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 1.0645 mm</title></rect>
+<rect x="829" y="435" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.8949 mm</title></rect>
+<rect x="860" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 1.7457 mm</title></rect>
+<rect x="891" y="435" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.8719 mm</title></rect>
+<text x="977" y="449" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="449" text-anchor="middle" font-size="14" font-weight="400">2.60</text>
+<rect x="16" y="467" width="1084" height="28" rx="2" fill="#edf3f5"><title></title></rect>
+<text x="26" y="487" text-anchor="start" font-size="16" font-weight="700">Command 5  ·  Turn</text>
+<text x="1088" y="487" text-anchor="end" font-size="15" font-weight="700">0 / 252 above 5 mm</text>
+<text x="22" y="546" text-anchor="start" font-size="14" font-weight="700">20261222</text>
+<text x="153" y="525" text-anchor="middle" font-size="14" font-weight="400">0.625</text>
+<text x="208" y="515" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.1073 mm</title></rect>
+<rect x="302" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0891 mm</title></rect>
+<rect x="333" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0736 mm</title></rect>
+<rect x="364" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.1334 mm</title></rect>
+<rect x="395" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.1899 mm</title></rect>
+<rect x="426" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0181 mm</title></rect>
+<rect x="457" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0277 mm</title></rect>
+<rect x="488" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.0324 mm</title></rect>
+<rect x="519" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0393 mm</title></rect>
+<rect x="550" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0309 mm</title></rect>
+<rect x="581" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0058 mm</title></rect>
+<rect x="612" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0287 mm</title></rect>
+<rect x="643" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.0162 mm</title></rect>
+<rect x="674" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.0518 mm</title></rect>
+<rect x="705" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0511 mm</title></rect>
+<rect x="736" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0600 mm</title></rect>
+<rect x="767" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0181 mm</title></rect>
+<rect x="798" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0375 mm</title></rect>
+<rect x="829" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.0092 mm</title></rect>
+<rect x="860" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0062 mm</title></rect>
+<rect x="891" y="501" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.0026 mm</title></rect>
+<text x="977" y="515" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="515" text-anchor="middle" font-size="14" font-weight="400">0.19</text>
+<text x="208" y="536" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.1073 mm</title></rect>
+<rect x="302" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0891 mm</title></rect>
+<rect x="333" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0736 mm</title></rect>
+<rect x="364" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.1334 mm</title></rect>
+<rect x="395" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.1899 mm</title></rect>
+<rect x="426" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0181 mm</title></rect>
+<rect x="457" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0277 mm</title></rect>
+<rect x="488" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.0324 mm</title></rect>
+<rect x="519" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0393 mm</title></rect>
+<rect x="550" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0309 mm</title></rect>
+<rect x="581" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0058 mm</title></rect>
+<rect x="612" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0287 mm</title></rect>
+<rect x="643" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.0162 mm</title></rect>
+<rect x="674" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.0518 mm</title></rect>
+<rect x="705" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0511 mm</title></rect>
+<rect x="736" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0600 mm</title></rect>
+<rect x="767" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0181 mm</title></rect>
+<rect x="798" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0375 mm</title></rect>
+<rect x="829" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.0092 mm</title></rect>
+<rect x="860" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0062 mm</title></rect>
+<rect x="891" y="522" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.0026 mm</title></rect>
+<text x="977" y="536" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="536" text-anchor="middle" font-size="14" font-weight="400">0.19</text>
+<text x="153" y="567" text-anchor="middle" font-size="14" font-weight="400">0.3125</text>
+<text x="208" y="557" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.0235 mm</title></rect>
+<rect x="302" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0238 mm</title></rect>
+<rect x="333" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.3562 mm</title></rect>
+<rect x="364" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.0275 mm</title></rect>
+<rect x="395" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.1890 mm</title></rect>
+<rect x="426" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0178 mm</title></rect>
+<rect x="457" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0099 mm</title></rect>
+<rect x="488" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.0595 mm</title></rect>
+<rect x="519" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0355 mm</title></rect>
+<rect x="550" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0115 mm</title></rect>
+<rect x="581" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0327 mm</title></rect>
+<rect x="612" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0403 mm</title></rect>
+<rect x="643" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.0365 mm</title></rect>
+<rect x="674" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.0504 mm</title></rect>
+<rect x="705" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0489 mm</title></rect>
+<rect x="736" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0249 mm</title></rect>
+<rect x="767" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0363 mm</title></rect>
+<rect x="798" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0432 mm</title></rect>
+<rect x="829" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.0301 mm</title></rect>
+<rect x="860" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0194 mm</title></rect>
+<rect x="891" y="543" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.4034 mm</title></rect>
+<text x="977" y="557" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="557" text-anchor="middle" font-size="14" font-weight="400">0.40</text>
+<text x="208" y="578" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.0235 mm</title></rect>
+<rect x="302" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0238 mm</title></rect>
+<rect x="333" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.3562 mm</title></rect>
+<rect x="364" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.0275 mm</title></rect>
+<rect x="395" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.1890 mm</title></rect>
+<rect x="426" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0178 mm</title></rect>
+<rect x="457" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0099 mm</title></rect>
+<rect x="488" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.0595 mm</title></rect>
+<rect x="519" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0355 mm</title></rect>
+<rect x="550" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0115 mm</title></rect>
+<rect x="581" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0327 mm</title></rect>
+<rect x="612" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0403 mm</title></rect>
+<rect x="643" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.0365 mm</title></rect>
+<rect x="674" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.0504 mm</title></rect>
+<rect x="705" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0489 mm</title></rect>
+<rect x="736" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0249 mm</title></rect>
+<rect x="767" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0363 mm</title></rect>
+<rect x="798" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0432 mm</title></rect>
+<rect x="829" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.0301 mm</title></rect>
+<rect x="860" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0194 mm</title></rect>
+<rect x="891" y="564" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.4034 mm</title></rect>
+<text x="977" y="578" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="578" text-anchor="middle" font-size="14" font-weight="400">0.40</text>
+<text x="22" y="635" text-anchor="start" font-size="14" font-weight="700">62027101</text>
+<text x="153" y="614" text-anchor="middle" font-size="14" font-weight="400">0.625</text>
+<text x="208" y="604" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.0462 mm</title></rect>
+<rect x="302" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0927 mm</title></rect>
+<rect x="333" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0772 mm</title></rect>
+<rect x="364" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.1028 mm</title></rect>
+<rect x="395" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.0583 mm</title></rect>
+<rect x="426" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0365 mm</title></rect>
+<rect x="457" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0534 mm</title></rect>
+<rect x="488" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.1515 mm</title></rect>
+<rect x="519" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0851 mm</title></rect>
+<rect x="550" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0572 mm</title></rect>
+<rect x="581" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0556 mm</title></rect>
+<rect x="612" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0517 mm</title></rect>
+<rect x="643" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.1059 mm</title></rect>
+<rect x="674" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.1152 mm</title></rect>
+<rect x="705" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0540 mm</title></rect>
+<rect x="736" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.1076 mm</title></rect>
+<rect x="767" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.1464 mm</title></rect>
+<rect x="798" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.1107 mm</title></rect>
+<rect x="829" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.1301 mm</title></rect>
+<rect x="860" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0092 mm</title></rect>
+<rect x="891" y="590" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.1749 mm</title></rect>
+<text x="977" y="604" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="604" text-anchor="middle" font-size="14" font-weight="400">0.17</text>
+<text x="208" y="625" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.0462 mm</title></rect>
+<rect x="302" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0927 mm</title></rect>
+<rect x="333" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0772 mm</title></rect>
+<rect x="364" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.1028 mm</title></rect>
+<rect x="395" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.0583 mm</title></rect>
+<rect x="426" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0365 mm</title></rect>
+<rect x="457" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0534 mm</title></rect>
+<rect x="488" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.1515 mm</title></rect>
+<rect x="519" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0851 mm</title></rect>
+<rect x="550" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0572 mm</title></rect>
+<rect x="581" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0556 mm</title></rect>
+<rect x="612" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0517 mm</title></rect>
+<rect x="643" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.1059 mm</title></rect>
+<rect x="674" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.1152 mm</title></rect>
+<rect x="705" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0540 mm</title></rect>
+<rect x="736" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.1076 mm</title></rect>
+<rect x="767" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.1464 mm</title></rect>
+<rect x="798" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.1107 mm</title></rect>
+<rect x="829" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.1301 mm</title></rect>
+<rect x="860" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0092 mm</title></rect>
+<rect x="891" y="611" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.1749 mm</title></rect>
+<text x="977" y="625" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="625" text-anchor="middle" font-size="14" font-weight="400">0.17</text>
+<text x="153" y="656" text-anchor="middle" font-size="14" font-weight="400">0.3125</text>
+<text x="208" y="646" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.0457 mm</title></rect>
+<rect x="302" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0869 mm</title></rect>
+<rect x="333" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0646 mm</title></rect>
+<rect x="364" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.0462 mm</title></rect>
+<rect x="395" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.0239 mm</title></rect>
+<rect x="426" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0640 mm</title></rect>
+<rect x="457" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0423 mm</title></rect>
+<rect x="488" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.0723 mm</title></rect>
+<rect x="519" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0310 mm</title></rect>
+<rect x="550" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0956 mm</title></rect>
+<rect x="581" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0361 mm</title></rect>
+<rect x="612" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0275 mm</title></rect>
+<rect x="643" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.0103 mm</title></rect>
+<rect x="674" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.0180 mm</title></rect>
+<rect x="705" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0480 mm</title></rect>
+<rect x="736" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0330 mm</title></rect>
+<rect x="767" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0497 mm</title></rect>
+<rect x="798" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0067 mm</title></rect>
+<rect x="829" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.0116 mm</title></rect>
+<rect x="860" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0094 mm</title></rect>
+<rect x="891" y="632" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.0109 mm</title></rect>
+<text x="977" y="646" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="646" text-anchor="middle" font-size="14" font-weight="400">0.10</text>
+<text x="208" y="667" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.0457 mm</title></rect>
+<rect x="302" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0869 mm</title></rect>
+<rect x="333" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0646 mm</title></rect>
+<rect x="364" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.0462 mm</title></rect>
+<rect x="395" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.0239 mm</title></rect>
+<rect x="426" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0640 mm</title></rect>
+<rect x="457" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0423 mm</title></rect>
+<rect x="488" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.0723 mm</title></rect>
+<rect x="519" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0310 mm</title></rect>
+<rect x="550" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0956 mm</title></rect>
+<rect x="581" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0361 mm</title></rect>
+<rect x="612" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0275 mm</title></rect>
+<rect x="643" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.0103 mm</title></rect>
+<rect x="674" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.0180 mm</title></rect>
+<rect x="705" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0480 mm</title></rect>
+<rect x="736" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0330 mm</title></rect>
+<rect x="767" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0497 mm</title></rect>
+<rect x="798" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0067 mm</title></rect>
+<rect x="829" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.0116 mm</title></rect>
+<rect x="860" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0094 mm</title></rect>
+<rect x="891" y="653" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.0109 mm</title></rect>
+<text x="977" y="667" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="667" text-anchor="middle" font-size="14" font-weight="400">0.10</text>
+<text x="22" y="724" text-anchor="start" font-size="14" font-weight="700">62027102</text>
+<text x="153" y="703" text-anchor="middle" font-size="14" font-weight="400">0.625</text>
+<text x="208" y="693" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.1629 mm</title></rect>
+<rect x="302" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0692 mm</title></rect>
+<rect x="333" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0750 mm</title></rect>
+<rect x="364" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.0400 mm</title></rect>
+<rect x="395" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.2334 mm</title></rect>
+<rect x="426" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0314 mm</title></rect>
+<rect x="457" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0657 mm</title></rect>
+<rect x="488" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.0380 mm</title></rect>
+<rect x="519" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0626 mm</title></rect>
+<rect x="550" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0167 mm</title></rect>
+<rect x="581" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0476 mm</title></rect>
+<rect x="612" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0545 mm</title></rect>
+<rect x="643" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.0293 mm</title></rect>
+<rect x="674" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.1174 mm</title></rect>
+<rect x="705" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0092 mm</title></rect>
+<rect x="736" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0442 mm</title></rect>
+<rect x="767" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0138 mm</title></rect>
+<rect x="798" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0451 mm</title></rect>
+<rect x="829" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.0109 mm</title></rect>
+<rect x="860" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0236 mm</title></rect>
+<rect x="891" y="679" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.0328 mm</title></rect>
+<text x="977" y="693" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="693" text-anchor="middle" font-size="14" font-weight="400">0.23</text>
+<text x="208" y="714" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.1629 mm</title></rect>
+<rect x="302" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.0692 mm</title></rect>
+<rect x="333" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0750 mm</title></rect>
+<rect x="364" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.0400 mm</title></rect>
+<rect x="395" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.2334 mm</title></rect>
+<rect x="426" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0314 mm</title></rect>
+<rect x="457" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.0657 mm</title></rect>
+<rect x="488" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.0380 mm</title></rect>
+<rect x="519" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0626 mm</title></rect>
+<rect x="550" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.0167 mm</title></rect>
+<rect x="581" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0476 mm</title></rect>
+<rect x="612" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0545 mm</title></rect>
+<rect x="643" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.0293 mm</title></rect>
+<rect x="674" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.1174 mm</title></rect>
+<rect x="705" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0092 mm</title></rect>
+<rect x="736" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0442 mm</title></rect>
+<rect x="767" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0138 mm</title></rect>
+<rect x="798" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0451 mm</title></rect>
+<rect x="829" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.0109 mm</title></rect>
+<rect x="860" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0236 mm</title></rect>
+<rect x="891" y="700" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.0328 mm</title></rect>
+<text x="977" y="714" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="714" text-anchor="middle" font-size="14" font-weight="400">0.23</text>
+<text x="153" y="745" text-anchor="middle" font-size="14" font-weight="400">0.3125</text>
+<text x="208" y="735" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.0812 mm</title></rect>
+<rect x="302" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.1348 mm</title></rect>
+<rect x="333" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0324 mm</title></rect>
+<rect x="364" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.0195 mm</title></rect>
+<rect x="395" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.0071 mm</title></rect>
+<rect x="426" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0404 mm</title></rect>
+<rect x="457" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.1147 mm</title></rect>
+<rect x="488" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.4752 mm</title></rect>
+<rect x="519" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0107 mm</title></rect>
+<rect x="550" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.2287 mm</title></rect>
+<rect x="581" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0157 mm</title></rect>
+<rect x="612" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0461 mm</title></rect>
+<rect x="643" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.1493 mm</title></rect>
+<rect x="674" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.0259 mm</title></rect>
+<rect x="705" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0336 mm</title></rect>
+<rect x="736" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0072 mm</title></rect>
+<rect x="767" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0175 mm</title></rect>
+<rect x="798" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0156 mm</title></rect>
+<rect x="829" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.2813 mm</title></rect>
+<rect x="860" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0187 mm</title></rect>
+<rect x="891" y="721" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.0126 mm</title></rect>
+<text x="977" y="735" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="735" text-anchor="middle" font-size="14" font-weight="400">0.48</text>
+<text x="208" y="756" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.0812 mm</title></rect>
+<rect x="302" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.1348 mm</title></rect>
+<rect x="333" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.0324 mm</title></rect>
+<rect x="364" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.0195 mm</title></rect>
+<rect x="395" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>80 ms, 0.0071 mm</title></rect>
+<rect x="426" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.0404 mm</title></rect>
+<rect x="457" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.1147 mm</title></rect>
+<rect x="488" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.4752 mm</title></rect>
+<rect x="519" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.0107 mm</title></rect>
+<rect x="550" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.2287 mm</title></rect>
+<rect x="581" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.0157 mm</title></rect>
+<rect x="612" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.0461 mm</title></rect>
+<rect x="643" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.1493 mm</title></rect>
+<rect x="674" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.0259 mm</title></rect>
+<rect x="705" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0336 mm</title></rect>
+<rect x="736" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.0072 mm</title></rect>
+<rect x="767" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.0175 mm</title></rect>
+<rect x="798" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.0156 mm</title></rect>
+<rect x="829" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.2813 mm</title></rect>
+<rect x="860" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.0187 mm</title></rect>
+<rect x="891" y="742" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.0126 mm</title></rect>
+<text x="977" y="756" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<text x="1060" y="756" text-anchor="middle" font-size="14" font-weight="400">0.48</text>
+<rect x="16" y="774" width="1084" height="28" rx="2" fill="#edf3f5"><title></title></rect>
+<text x="26" y="794" text-anchor="start" font-size="16" font-weight="700">Command 6  ·  Forward</text>
+<text x="1088" y="794" text-anchor="end" font-size="15" font-weight="700">45 / 252 above 5 mm</text>
+<text x="22" y="853" text-anchor="start" font-size="14" font-weight="700">20261222</text>
+<text x="153" y="832" text-anchor="middle" font-size="14" font-weight="400">0.625</text>
+<text x="208" y="822" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="808" width="29" height="19" rx="2" fill="#f5bf63"><title>0 ms, 8.0376 mm</title></rect>
+<rect x="302" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 3.8307 mm</title></rect>
+<rect x="333" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 2.2146 mm</title></rect>
+<rect x="364" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 2.8257 mm</title></rect>
+<rect x="395" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 2.9417 mm</title></rect>
+<rect x="426" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.0235 mm</title></rect>
+<rect x="457" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.4718 mm</title></rect>
+<rect x="488" y="808" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.4012 mm</title></rect>
+<rect x="519" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 3.6509 mm</title></rect>
+<rect x="550" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 3.7880 mm</title></rect>
+<rect x="581" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 1.3435 mm</title></rect>
+<rect x="612" y="808" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.6061 mm</title></rect>
+<rect x="643" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 1.4207 mm</title></rect>
+<rect x="674" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 1.8091 mm</title></rect>
+<rect x="705" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 2.3133 mm</title></rect>
+<rect x="736" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 1.4231 mm</title></rect>
+<rect x="767" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 2.9915 mm</title></rect>
+<rect x="798" y="808" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.9737 mm</title></rect>
+<rect x="829" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.5356 mm</title></rect>
+<rect x="860" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 3.2402 mm</title></rect>
+<rect x="891" y="808" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 3.6808 mm</title></rect>
+<text x="977" y="822" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="1060" y="822" text-anchor="middle" font-size="14" font-weight="400">8.04</text>
+<text x="208" y="843" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="829" width="29" height="19" rx="2" fill="#d3613a"><title>0 ms, 13.6270 mm</title></rect>
+<rect x="302" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 3.6981 mm</title></rect>
+<rect x="333" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 1.3984 mm</title></rect>
+<rect x="364" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 3.1470 mm</title></rect>
+<rect x="395" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 2.1155 mm</title></rect>
+<rect x="426" y="829" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.8307 mm</title></rect>
+<rect x="457" y="829" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.7604 mm</title></rect>
+<rect x="488" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 1.0977 mm</title></rect>
+<rect x="519" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 2.9969 mm</title></rect>
+<rect x="550" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 3.4222 mm</title></rect>
+<rect x="581" y="829" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.4903 mm</title></rect>
+<rect x="612" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 1.7184 mm</title></rect>
+<rect x="643" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 1.7658 mm</title></rect>
+<rect x="674" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 1.9293 mm</title></rect>
+<rect x="705" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 1.6726 mm</title></rect>
+<rect x="736" y="829" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.7845 mm</title></rect>
+<rect x="767" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 1.1849 mm</title></rect>
+<rect x="798" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 2.3631 mm</title></rect>
+<rect x="829" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.3899 mm</title></rect>
+<rect x="860" y="829" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.6727 mm</title></rect>
+<rect x="891" y="829" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.1537 mm</title></rect>
+<text x="977" y="843" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="1060" y="843" text-anchor="middle" font-size="14" font-weight="400">13.63</text>
+<text x="153" y="874" text-anchor="middle" font-size="14" font-weight="400">0.3125</text>
+<text x="208" y="864" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="850" width="29" height="19" rx="2" fill="#f5bf63"><title>0 ms, 9.5611 mm</title></rect>
+<rect x="302" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 2.6916 mm</title></rect>
+<rect x="333" y="850" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.8644 mm</title></rect>
+<rect x="364" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 4.2007 mm</title></rect>
+<rect x="395" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 2.3463 mm</title></rect>
+<rect x="426" y="850" width="29" height="19" rx="2" fill="#e7eef1"><title>100 ms, 0.5383 mm</title></rect>
+<rect x="457" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 2.9322 mm</title></rect>
+<rect x="488" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 1.6632 mm</title></rect>
+<rect x="519" y="850" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.3519 mm</title></rect>
+<rect x="550" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 2.3113 mm</title></rect>
+<rect x="581" y="850" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.1379 mm</title></rect>
+<rect x="612" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 4.1374 mm</title></rect>
+<rect x="643" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 2.8560 mm</title></rect>
+<rect x="674" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 1.0454 mm</title></rect>
+<rect x="705" y="850" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.5122 mm</title></rect>
+<rect x="736" y="850" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.8544 mm</title></rect>
+<rect x="767" y="850" width="29" height="19" rx="2" fill="#e7eef1"><title>320 ms, 0.3395 mm</title></rect>
+<rect x="798" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 2.2643 mm</title></rect>
+<rect x="829" y="850" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.2631 mm</title></rect>
+<rect x="860" y="850" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.4809 mm</title></rect>
+<rect x="891" y="850" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 2.8564 mm</title></rect>
+<text x="977" y="864" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="1060" y="864" text-anchor="middle" font-size="14" font-weight="400">9.56</text>
+<text x="208" y="885" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="871" width="29" height="19" rx="2" fill="#d3613a"><title>0 ms, 17.9983 mm</title></rect>
+<rect x="302" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 3.0092 mm</title></rect>
+<rect x="333" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 2.3426 mm</title></rect>
+<rect x="364" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 3.1166 mm</title></rect>
+<rect x="395" y="871" width="29" height="19" rx="2" fill="#f5bf63"><title>80 ms, 5.3160 mm</title></rect>
+<rect x="426" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.6077 mm</title></rect>
+<rect x="457" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.8869 mm</title></rect>
+<rect x="488" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 1.2722 mm</title></rect>
+<rect x="519" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 2.2659 mm</title></rect>
+<rect x="550" y="871" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.7709 mm</title></rect>
+<rect x="581" y="871" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.9902 mm</title></rect>
+<rect x="612" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 1.9725 mm</title></rect>
+<rect x="643" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 2.3175 mm</title></rect>
+<rect x="674" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 1.1963 mm</title></rect>
+<rect x="705" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 2.1532 mm</title></rect>
+<rect x="736" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 1.0263 mm</title></rect>
+<rect x="767" y="871" width="29" height="19" rx="2" fill="#f5bf63"><title>320 ms, 5.5970 mm</title></rect>
+<rect x="798" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 1.2763 mm</title></rect>
+<rect x="829" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.3091 mm</title></rect>
+<rect x="860" y="871" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 1.3468 mm</title></rect>
+<rect x="891" y="871" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.6240 mm</title></rect>
+<text x="977" y="885" text-anchor="middle" font-size="14" font-weight="400">3</text>
+<text x="1060" y="885" text-anchor="middle" font-size="14" font-weight="400">18.00</text>
+<text x="22" y="942" text-anchor="start" font-size="14" font-weight="700">62027101</text>
+<text x="153" y="921" text-anchor="middle" font-size="14" font-weight="400">0.625</text>
+<text x="208" y="911" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 1.3776 mm</title></rect>
+<rect x="302" y="897" width="29" height="19" rx="2" fill="#f5bf63"><title>20 ms, 6.5137 mm</title></rect>
+<rect x="333" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 1.5133 mm</title></rect>
+<rect x="364" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 2.2369 mm</title></rect>
+<rect x="395" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 2.8722 mm</title></rect>
+<rect x="426" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.6000 mm</title></rect>
+<rect x="457" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 2.5063 mm</title></rect>
+<rect x="488" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 3.0894 mm</title></rect>
+<rect x="519" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 1.8924 mm</title></rect>
+<rect x="550" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 3.2529 mm</title></rect>
+<rect x="581" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 2.1472 mm</title></rect>
+<rect x="612" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 2.1383 mm</title></rect>
+<rect x="643" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 1.4097 mm</title></rect>
+<rect x="674" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 1.8970 mm</title></rect>
+<rect x="705" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 3.7416 mm</title></rect>
+<rect x="736" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 3.6359 mm</title></rect>
+<rect x="767" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 3.7350 mm</title></rect>
+<rect x="798" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 3.2398 mm</title></rect>
+<rect x="829" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.5196 mm</title></rect>
+<rect x="860" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 4.0043 mm</title></rect>
+<rect x="891" y="897" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.4176 mm</title></rect>
+<text x="977" y="911" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="1060" y="911" text-anchor="middle" font-size="14" font-weight="400">6.51</text>
+<text x="208" y="932" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 4.5329 mm</title></rect>
+<rect x="302" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 3.5732 mm</title></rect>
+<rect x="333" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>40 ms, 8.8041 mm</title></rect>
+<rect x="364" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>60 ms, 6.8558 mm</title></rect>
+<rect x="395" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 2.1260 mm</title></rect>
+<rect x="426" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.6788 mm</title></rect>
+<rect x="457" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 3.3440 mm</title></rect>
+<rect x="488" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 1.7546 mm</title></rect>
+<rect x="519" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>160 ms, 5.6880 mm</title></rect>
+<rect x="550" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 4.4467 mm</title></rect>
+<rect x="581" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>200 ms, 6.8886 mm</title></rect>
+<rect x="612" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 4.5625 mm</title></rect>
+<rect x="643" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 1.1287 mm</title></rect>
+<rect x="674" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 1.8165 mm</title></rect>
+<rect x="705" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>280 ms, 6.0804 mm</title></rect>
+<rect x="736" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>300 ms, 6.8117 mm</title></rect>
+<rect x="767" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>320 ms, 6.5145 mm</title></rect>
+<rect x="798" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>340 ms, 6.0243 mm</title></rect>
+<rect x="829" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>360 ms, 5.0981 mm</title></rect>
+<rect x="860" y="918" width="29" height="19" rx="2" fill="#f5bf63"><title>380 ms, 9.2897 mm</title></rect>
+<rect x="891" y="918" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.1022 mm</title></rect>
+<text x="977" y="932" text-anchor="middle" font-size="14" font-weight="400">10</text>
+<text x="1060" y="932" text-anchor="middle" font-size="14" font-weight="400">9.29</text>
+<text x="153" y="963" text-anchor="middle" font-size="14" font-weight="400">0.3125</text>
+<text x="208" y="953" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="939" width="29" height="19" rx="2" fill="#a2c3d0"><title>0 ms, 2.7634 mm</title></rect>
+<rect x="302" y="939" width="29" height="19" rx="2" fill="#f5bf63"><title>20 ms, 5.4675 mm</title></rect>
+<rect x="333" y="939" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 1.8993 mm</title></rect>
+<rect x="364" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>60 ms, 0.7642 mm</title></rect>
+<rect x="395" y="939" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 1.1608 mm</title></rect>
+<rect x="426" y="939" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.1383 mm</title></rect>
+<rect x="457" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>120 ms, 0.9733 mm</title></rect>
+<rect x="488" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>140 ms, 0.3688 mm</title></rect>
+<rect x="519" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>160 ms, 0.6590 mm</title></rect>
+<rect x="550" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.9920 mm</title></rect>
+<rect x="581" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>200 ms, 0.6050 mm</title></rect>
+<rect x="612" y="939" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 1.0267 mm</title></rect>
+<rect x="643" y="939" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 2.0918 mm</title></rect>
+<rect x="674" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.3726 mm</title></rect>
+<rect x="705" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.9010 mm</title></rect>
+<rect x="736" y="939" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 1.4214 mm</title></rect>
+<rect x="767" y="939" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 1.0310 mm</title></rect>
+<rect x="798" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.6974 mm</title></rect>
+<rect x="829" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.5800 mm</title></rect>
+<rect x="860" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.4826 mm</title></rect>
+<rect x="891" y="939" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.3314 mm</title></rect>
+<text x="977" y="953" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="1060" y="953" text-anchor="middle" font-size="14" font-weight="400">5.47</text>
+<text x="208" y="974" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="960" width="29" height="19" rx="2" fill="#e7eef1"><title>0 ms, 0.6760 mm</title></rect>
+<rect x="302" y="960" width="29" height="19" rx="2" fill="#f5bf63"><title>20 ms, 6.6201 mm</title></rect>
+<rect x="333" y="960" width="29" height="19" rx="2" fill="#f5bf63"><title>40 ms, 5.7574 mm</title></rect>
+<rect x="364" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 3.9892 mm</title></rect>
+<rect x="395" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>80 ms, 2.9055 mm</title></rect>
+<rect x="426" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 1.3190 mm</title></rect>
+<rect x="457" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 1.6262 mm</title></rect>
+<rect x="488" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 1.5516 mm</title></rect>
+<rect x="519" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 1.8519 mm</title></rect>
+<rect x="550" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 1.9886 mm</title></rect>
+<rect x="581" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 2.0492 mm</title></rect>
+<rect x="612" y="960" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.7433 mm</title></rect>
+<rect x="643" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 2.5269 mm</title></rect>
+<rect x="674" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 1.7918 mm</title></rect>
+<rect x="705" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 2.5534 mm</title></rect>
+<rect x="736" y="960" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.5176 mm</title></rect>
+<rect x="767" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 2.7313 mm</title></rect>
+<rect x="798" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 3.8177 mm</title></rect>
+<rect x="829" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 3.7517 mm</title></rect>
+<rect x="860" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 2.1856 mm</title></rect>
+<rect x="891" y="960" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.9587 mm</title></rect>
+<text x="977" y="974" text-anchor="middle" font-size="14" font-weight="400">2</text>
+<text x="1060" y="974" text-anchor="middle" font-size="14" font-weight="400">6.62</text>
+<text x="22" y="1031" text-anchor="start" font-size="14" font-weight="700">62027102</text>
+<text x="153" y="1010" text-anchor="middle" font-size="14" font-weight="400">0.625</text>
+<text x="208" y="1000" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="986" width="29" height="19" rx="2" fill="#f5bf63"><title>0 ms, 8.4563 mm</title></rect>
+<rect x="302" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 1.1090 mm</title></rect>
+<rect x="333" y="986" width="29" height="19" rx="2" fill="#f5bf63"><title>40 ms, 7.5784 mm</title></rect>
+<rect x="364" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 4.7842 mm</title></rect>
+<rect x="395" y="986" width="29" height="19" rx="2" fill="#d3613a"><title>80 ms, 10.4034 mm</title></rect>
+<rect x="426" y="986" width="29" height="19" rx="2" fill="#d3613a"><title>100 ms, 11.3872 mm</title></rect>
+<rect x="457" y="986" width="29" height="19" rx="2" fill="#d3613a"><title>120 ms, 11.3839 mm</title></rect>
+<rect x="488" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 1.9587 mm</title></rect>
+<rect x="519" y="986" width="29" height="19" rx="2" fill="#f5bf63"><title>160 ms, 6.3972 mm</title></rect>
+<rect x="550" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 3.0947 mm</title></rect>
+<rect x="581" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 4.6820 mm</title></rect>
+<rect x="612" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 1.1558 mm</title></rect>
+<rect x="643" y="986" width="29" height="19" rx="2" fill="#f5bf63"><title>240 ms, 5.8203 mm</title></rect>
+<rect x="674" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 3.4815 mm</title></rect>
+<rect x="705" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 1.4973 mm</title></rect>
+<rect x="736" y="986" width="29" height="19" rx="2" fill="#f5bf63"><title>300 ms, 5.6018 mm</title></rect>
+<rect x="767" y="986" width="29" height="19" rx="2" fill="#f5bf63"><title>320 ms, 6.3930 mm</title></rect>
+<rect x="798" y="986" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.1626 mm</title></rect>
+<rect x="829" y="986" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.9099 mm</title></rect>
+<rect x="860" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 2.2413 mm</title></rect>
+<rect x="891" y="986" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.3939 mm</title></rect>
+<text x="977" y="1000" text-anchor="middle" font-size="14" font-weight="400">9</text>
+<text x="1060" y="1000" text-anchor="middle" font-size="14" font-weight="400">11.39</text>
+<text x="208" y="1021" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="1007" width="29" height="19" rx="2" fill="#d3613a"><title>0 ms, 10.6769 mm</title></rect>
+<rect x="302" y="1007" width="29" height="19" rx="2" fill="#f5bf63"><title>20 ms, 9.1183 mm</title></rect>
+<rect x="333" y="1007" width="29" height="19" rx="2" fill="#e7eef1"><title>40 ms, 0.1448 mm</title></rect>
+<rect x="364" y="1007" width="29" height="19" rx="2" fill="#a2c3d0"><title>60 ms, 1.0139 mm</title></rect>
+<rect x="395" y="1007" width="29" height="19" rx="2" fill="#f5bf63"><title>80 ms, 9.6008 mm</title></rect>
+<rect x="426" y="1007" width="29" height="19" rx="2" fill="#d3613a"><title>100 ms, 13.5307 mm</title></rect>
+<rect x="457" y="1007" width="29" height="19" rx="2" fill="#d3613a"><title>120 ms, 12.7361 mm</title></rect>
+<rect x="488" y="1007" width="29" height="19" rx="2" fill="#f5bf63"><title>140 ms, 5.9940 mm</title></rect>
+<rect x="519" y="1007" width="29" height="19" rx="2" fill="#f5bf63"><title>160 ms, 5.7290 mm</title></rect>
+<rect x="550" y="1007" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 3.0245 mm</title></rect>
+<rect x="581" y="1007" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 1.8038 mm</title></rect>
+<rect x="612" y="1007" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 4.0878 mm</title></rect>
+<rect x="643" y="1007" width="29" height="19" rx="2" fill="#f5bf63"><title>240 ms, 5.3044 mm</title></rect>
+<rect x="674" y="1007" width="29" height="19" rx="2" fill="#a2c3d0"><title>260 ms, 3.3130 mm</title></rect>
+<rect x="705" y="1007" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 3.5496 mm</title></rect>
+<rect x="736" y="1007" width="29" height="19" rx="2" fill="#f5bf63"><title>300 ms, 7.2555 mm</title></rect>
+<rect x="767" y="1007" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 2.8960 mm</title></rect>
+<rect x="798" y="1007" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.6688 mm</title></rect>
+<rect x="829" y="1007" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.7523 mm</title></rect>
+<rect x="860" y="1007" width="29" height="19" rx="2" fill="#a2c3d0"><title>380 ms, 1.7975 mm</title></rect>
+<rect x="891" y="1007" width="29" height="19" rx="2" fill="#f5bf63"><title>400 ms, 5.2676 mm</title></rect>
+<text x="977" y="1021" text-anchor="middle" font-size="14" font-weight="400">10</text>
+<text x="1060" y="1021" text-anchor="middle" font-size="14" font-weight="400">13.53</text>
+<text x="153" y="1052" text-anchor="middle" font-size="14" font-weight="400">0.3125</text>
+<text x="208" y="1042" text-anchor="start" font-size="14" font-weight="400">fast</text>
+<rect x="271" y="1028" width="29" height="19" rx="2" fill="#d3613a"><title>0 ms, 13.4573 mm</title></rect>
+<rect x="302" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>20 ms, 3.1538 mm</title></rect>
+<rect x="333" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 2.5409 mm</title></rect>
+<rect x="364" y="1028" width="29" height="19" rx="2" fill="#802847"><title>60 ms, 22.1693 mm</title></rect>
+<rect x="395" y="1028" width="29" height="19" rx="2" fill="#802847"><title>80 ms, 20.0175 mm</title></rect>
+<rect x="426" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 3.2731 mm</title></rect>
+<rect x="457" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 4.5210 mm</title></rect>
+<rect x="488" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 3.1723 mm</title></rect>
+<rect x="519" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 3.5155 mm</title></rect>
+<rect x="550" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>180 ms, 2.3590 mm</title></rect>
+<rect x="581" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 1.5273 mm</title></rect>
+<rect x="612" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>220 ms, 1.7731 mm</title></rect>
+<rect x="643" y="1028" width="29" height="19" rx="2" fill="#e7eef1"><title>240 ms, 0.0674 mm</title></rect>
+<rect x="674" y="1028" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.7998 mm</title></rect>
+<rect x="705" y="1028" width="29" height="19" rx="2" fill="#e7eef1"><title>280 ms, 0.0417 mm</title></rect>
+<rect x="736" y="1028" width="29" height="19" rx="2" fill="#e7eef1"><title>300 ms, 0.7336 mm</title></rect>
+<rect x="767" y="1028" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 2.5432 mm</title></rect>
+<rect x="798" y="1028" width="29" height="19" rx="2" fill="#e7eef1"><title>340 ms, 0.2432 mm</title></rect>
+<rect x="829" y="1028" width="29" height="19" rx="2" fill="#e7eef1"><title>360 ms, 0.5913 mm</title></rect>
+<rect x="860" y="1028" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.6458 mm</title></rect>
+<rect x="891" y="1028" width="29" height="19" rx="2" fill="#e7eef1"><title>400 ms, 0.4514 mm</title></rect>
+<text x="977" y="1042" text-anchor="middle" font-size="14" font-weight="400">3</text>
+<text x="1060" y="1042" text-anchor="middle" font-size="14" font-weight="400">22.17</text>
+<text x="208" y="1063" text-anchor="start" font-size="14" font-weight="400">slow</text>
+<rect x="271" y="1049" width="29" height="19" rx="2" fill="#f5bf63"><title>0 ms, 7.2086 mm</title></rect>
+<rect x="302" y="1049" width="29" height="19" rx="2" fill="#e7eef1"><title>20 ms, 0.2192 mm</title></rect>
+<rect x="333" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>40 ms, 2.1046 mm</title></rect>
+<rect x="364" y="1049" width="29" height="19" rx="2" fill="#d3613a"><title>60 ms, 14.1201 mm</title></rect>
+<rect x="395" y="1049" width="29" height="19" rx="2" fill="#d3613a"><title>80 ms, 13.7013 mm</title></rect>
+<rect x="426" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>100 ms, 2.1810 mm</title></rect>
+<rect x="457" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>120 ms, 3.2211 mm</title></rect>
+<rect x="488" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>140 ms, 2.7070 mm</title></rect>
+<rect x="519" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>160 ms, 1.1786 mm</title></rect>
+<rect x="550" y="1049" width="29" height="19" rx="2" fill="#e7eef1"><title>180 ms, 0.6759 mm</title></rect>
+<rect x="581" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>200 ms, 1.2908 mm</title></rect>
+<rect x="612" y="1049" width="29" height="19" rx="2" fill="#e7eef1"><title>220 ms, 0.7572 mm</title></rect>
+<rect x="643" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>240 ms, 1.1413 mm</title></rect>
+<rect x="674" y="1049" width="29" height="19" rx="2" fill="#e7eef1"><title>260 ms, 0.8663 mm</title></rect>
+<rect x="705" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>280 ms, 1.0484 mm</title></rect>
+<rect x="736" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>300 ms, 1.5040 mm</title></rect>
+<rect x="767" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>320 ms, 1.4683 mm</title></rect>
+<rect x="798" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>340 ms, 2.3035 mm</title></rect>
+<rect x="829" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>360 ms, 1.3103 mm</title></rect>
+<rect x="860" y="1049" width="29" height="19" rx="2" fill="#e7eef1"><title>380 ms, 0.8181 mm</title></rect>
+<rect x="891" y="1049" width="29" height="19" rx="2" fill="#a2c3d0"><title>400 ms, 1.5054 mm</title></rect>
+<text x="977" y="1063" text-anchor="middle" font-size="14" font-weight="400">3</text>
+<text x="1060" y="1063" text-anchor="middle" font-size="14" font-weight="400">14.12</text>
+<text x="23" y="1102" text-anchor="start" font-size="14" font-weight="400">Warm cells exceed 5 mm. The same three launch seeds recur throughout. Cells are dependent engineering cases.</text>
+</g></svg>

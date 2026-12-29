@@ -11,4 +11,4 @@ Separate the physical effects of foot contact and floor recovery from numerical 
 
 ## Current status
 
-All 280 [locked and mobile guide cases](mode_test/README.md) pass numerical checks. **Walking validation remains open.** Endpoint drift can exceed 5 mm on [continuous rigid ground](LATERAL-SEAM.md).
+All 280 [guided cases](mode_test/README.md) pass numerical checks. **Walking remains unqualified.** Changing the integration step for [one 5 ms interval](propagation/README.md) shifted the endpoint by up to 22.17 mm.

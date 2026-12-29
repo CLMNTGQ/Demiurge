@@ -7,7 +7,7 @@
 - [x] [Verified the horizontal guide](fixtures/README.md) against an independent implementation. All 140 configurations pass. These fixtures have no walking policy, foot contacts or robot release authority.
 - [x] [Extended the coupling grid](fixtures/COUPLING.md) to secondary masses 0.30, 0.45 and 0.60 kg and link stiffness 70, 95 and 120 N/m. All 315 coupled cases pass the original criteria, including the previous 35. The center reproduces exactly.
 - [x] [Locked and mobile link](mode_test/README.md) passed 280 cases, 28 controls and the overlap check. Keep all diagnostic data outside the sensor interface.
-- [ ] **2 January 2027.** Preserve the fixture manifest for independent offline checks. Continue the walking perturbation work separately. The guide has no walking release authority.
+- [x] **Cycle 22 measurement review.** Preserve both native guide tables. [Prediction measurements](https://github.com/CLMNTGQ/Physical-JEPA/blob/main/measurement22/README.md) and [decision bits](https://github.com/CLMNTGQ/probe-or-step/blob/main/measurement22/README.md) follow separate clocks and noise assumptions. The latter agree with nominal uncorrected native trajectories at 40, 100 and 200 ms to within 0.000029 mm. No robot sensor calibration follows.
 
 ## Completed
 
@@ -28,12 +28,17 @@
 - [x] [Replayed 232 matched windows](LOCAL14.md) on commands 2, 5 and 6. The first interval has the same discrepancy across commands. The turn never touches the target and stays within 0.20 mm of the other endpoint.
 - [x] [Rejected the elliptic cone](ADR/0007-isolate-contact-formulation.md) after 0/9 passes at the original steps. No default change.
 
-## 29 December · measure propagation from one interval
+## Cycle 22 · propagation from one motor interval
 
-- [ ] For each exposed start, plate and command 2, 5 or 6, clone the complete state at launch. Change only the first 5 ms integration grid, in both directions between 0.625 and 0.3125 ms. Rejoin the native grid with live feedback, original delay queues, motor timing, plate memory and random stream. Include a same-grid copy and a full alternate-grid walk from that same launch. Reproduce the native hash before interpreting a changed path.
-- [ ] Repeat separately at the first motor interval of each 20 ms tick through 400 ms. Predefine the intervals independently of contact and endpoint outcomes. Compare the signed lateral deviation, velocity, contact order, delay, torque and XY after 20, 100 and 400 ms and at 2,400 ms. Keep every failure and all three starts. A single isolated interval exceeding 5 mm at the endpoint demonstrates sufficiency for that path. If none does, test accumulation over consecutive intervals before changing contact parameters. A short-window result cannot release a walking bank.
+- [x] [Switch one integration interval](propagation/README.md) at each of 21 fixed times through 400 ms. Native hashes match 36/36. The change alone is sufficient for 58/756 endpoints to exceed 5 mm. All 12 forward native paths have at least one failure. The no-touch turn stays below 0.5 mm. Keep all three starts exposed. The multiple-interval fallback is unnecessary.
+- [x] Recheck the [original qualification](REFRESH.md) separately, including rigid ground, fresh settlement and reversed forks. The three archived tables reproduce. The 2/9 original and 5/9 refreshed results remain on hold.
 
-## 2 January 2027 · qualify a revised candidate
+## 2 January 2027 · isolate amplification before proposing a repair
+
+- [ ] For all three starts and both plates, repeat the launch-only switch on commands 2, 5 and 6 in both directions. Compare live control with a short replay of the matching native policy commands for the first 100 ms. Keep the motor feedback, lag sequence and physics live. Resume normal policy updates with the replayed action history. Include unperturbed replay and an identical launch. Abort on failed hash controls or a fall. The [full playback failure](FEEDBACK12.md) makes a long open-loop replay unsuitable.
+- [ ] Check whether growth through 100 and 400 ms persists with the early commands fixed. Preserve onset, signed XY, torque and velocity, then compare the paired effect on the 2,400 ms endpoint. Persistence would rule out early policy changes as a necessary cause for those paths. This diagnostic cannot by itself justify a parameter change.
+
+## Conditional qualification of a revised candidate
 
 - [ ] Repeat all three starts and three surfaces with independent settling at 2.5 and 1.25 ms. Require 9/9 under the [original criteria](REFRESH-DESIGN.md), including identical first two support sides in order, onset differences ≤20 ms, peak compression difference ≤0.5 mm, endpoint XY drift ≤5 mm and vertical alignment ≥0.5.
 - [ ] Verify exact fixed-step replay, reversed order, delay queues, 200 Hz motor and 50 Hz policy clocks and pre-contact equality. After a full pass, audit 216 branch pairs and independent starts. Record label disagreements even inside XY tolerance.

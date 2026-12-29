@@ -1,0 +1,17 @@
+# Does one 5 ms interval change where MicroDuck finishes?
+
+29 December 2026 · Cycle 22 engineering design · [Starting plan](https://github.com/CLMNTGQ/Demiurge/blob/7373b1a21c16ffaa6bfd25cf473d637eca73ec1a/nextstep.md) · [Local measurements](../LOCAL14.md)
+
+A lateral velocity discrepancy already appears in the first motor interval from identical states. A full walk compares thousands of different integration steps. To test sufficiency, change the integration grid once and allow the live controller and plant to respond normally. A competing explanation is that settlement or repeated changes are needed before endpoint drift can exceed 5 mm.
+
+## Exposed paths and controls
+
+Use the original 67.5 g payload, corrected DOF indexing, historical force timing, three exposed launches, fast and slow supports, commands 2, 5 and 6, and both native integration steps of 0.625 and 0.3125 ms. Settle independently at each native step. Snapshot the complete launch, including the delay stream. Match each of the 36 original trace hashes. Replay each launch with the new runner on its own step to verify identical observations, commands, pose, forces, slip, travel and material memory. Also use the opposite grid for the full walk from that same launch. No change of model, parameters, command or solver settings beyond the declared step.
+
+For each native launch use a separate copy for each intervention at 0, 20, …, 400 ms inclusive. Change only the first 5 ms interval of that policy tick to the other grid after the native motor update. Rejoin before the next update. Keep the 50 Hz policy, 200 Hz motor, full control feedback, 3–6 motor-tick random delays, and the same exponential plate update with the appropriate rate. Do not refresh forces at rejoin. Retain all 36 × 21 = 756 comparisons. Verify warning-free execution, alignment, actual integration counts, elapsed time within 1 ns, delay draws, and fast/slow public equality before the earlier touch. Check whether each altered interval ends before touch. Keep command 5 as the intended no-touch control, checking every branch.
+
+## Measurements and stopping rule
+
+Compare altered minus native in the common horizontal launch frame. Record signed forward and lateral displacement, XY norm, lateral velocity, applied delayed target and commanded torque differences at 20, 100 and 400 ms after the start of the intervention, plus 2,400 ms from launch. Report first target touch and the first two sustained support sides and onset times. Preserve a causal reading of support detection by counting its 10 ms confirmation latency when reporting at intermediate times. Project the piecewise constant force samples onto the 0.3125 ms clock by repetition. Use the existing 1 N for 10 ms and 0.5 N for 20 ms release rule. Record the lag sequence separately from the contents of the delay queue. Torque refers to the BAM command before actuator limits. Diagnostics stay outside sensor packets.
+
+A single isolated change producing endpoint XY above 5 mm proves sufficiency for that path. Report counts by command, direction and start, failures of the launch-only change, common and differential lateral drift across plates, and absence of supports. Interventions on one path are dependent. If none exceeds 5 mm, test consecutive intervals before changing contacts. This diagnostic can neither qualify walks nor identify the contribution of any one component inside live feedback. The original 2.5/1.25 ms nine-case gate with independent settling and a rigid control remains binding.
