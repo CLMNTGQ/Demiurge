@@ -1,6 +1,12 @@
-# Démiurge engineering next steps · 28 December 2026
+# Démiurge engineering next steps · 29 December 2026
 
-**Release on hold.** The [alternative contact model](LOCAL14.md) and [10 ms refinement](CONTACT.md) both fail the original walking criteria. All starts remain exposed. Dates are conditional review points.
+**Walking release on hold.** The [alternative contact model](LOCAL14.md) and [10 ms refinement](CONTACT.md) both fail the original walking criteria. All starts remain exposed. Dates are conditional review points.
+
+## Controlled guides · independent engineering work
+
+- [x] [Verified the horizontal guide](fixtures/README.md) against an independent implementation. All 140 configurations pass. These fixtures have no walking policy, foot contacts or robot release authority.
+- [x] [Extended the coupling grid](fixtures/COUPLING.md) to secondary masses 0.30, 0.45 and 0.60 kg and link stiffness 70, 95 and 120 N/m. All 315 coupled cases pass the original criteria, including the previous 35. The center reproduces exactly.
+- [ ] **2 January 2027.** Preserve the fixture manifest for independent offline checks. Continue the walking perturbation work separately. The guide has no walking release authority.
 
 ## Completed
 

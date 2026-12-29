@@ -11,4 +11,4 @@ Separate the physical effects of foot contact and floor recovery from numerical 
 
 ## Current status
 
-**Walking validation remains open.** The simulated endpoint shifts by more than 5 mm on two of three starts even on [continuous rigid ground](LATERAL-SEAM.md). The [alternative contact model](LOCAL14.md) failed all nine walking checks. The reference is unchanged.
+All 140 [controlled guide cases](fixtures/README.md) and 280 additional coupling cases pass numerical checks. **Walking validation remains open.** Endpoint drift can exceed 5 mm even on [continuous rigid ground](LATERAL-SEAM.md).

@@ -1,0 +1,28 @@
+{
+  "displacement": "x along the slide axis in mm, zero at launch",
+  "dt_us": [
+    500,
+    250,
+    125
+  ],
+  "external_assets": [],
+  "initial": "rest except x velocity",
+  "inputs": {
+    "DESIGN.md": "68af86661d7bf9a849cc8d395c67c4ac3ac84ef646fc0a42ada9246d4cec9e94",
+    "oscillator.py": "7575b08e84097f85a8a901c21258bb7da66f5d37c2e3eac1d69042ad496621be"
+  },
+  "mujoco": "3.10.0",
+  "numpy": "2.3.5",
+  "outputs": {
+    "cases.csv": "814676ea5c5fc3e8f9a264a43530849787554cb301ddc1852a9c2f8447f6536b",
+    "contrasts.csv": "cce3e5235988a6ee523ad4564bde9df4379a02dada90f492a718f6e32d66e306",
+    "samples.csv": "d95d00a61db4c621ce5511cefad54e1a69530a4544070400d6bf16915f5d92c0"
+  },
+  "passed": true,
+  "python": "3.12.16",
+  "reference_us": 62.5,
+  "sample_ms": 20,
+  "schema": "demiurge/oscillator-1",
+  "scope": "exposed deterministic engineering panel",
+  "streams": []
+}

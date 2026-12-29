@@ -1,0 +1,18 @@
+{
+  "cases": 315,
+  "center_reproduced": true,
+  "inputs": {
+    "COUPLING.md": "5758c421d6ec9a03c812bcddebebd19af1a33cf07e912d8cf2128f9730957c2d",
+    "coupling.py": "a067143546337cf668f4619168967576b1d356f38e63ef207538e6e5d8a4d67f",
+    "oscillator.py": "7575b08e84097f85a8a901c21258bb7da66f5d37c2e3eac1d69042ad496621be",
+    "results/cases.csv": "814676ea5c5fc3e8f9a264a43530849787554cb301ddc1852a9c2f8447f6536b",
+    "results/samples.csv": "d95d00a61db4c621ce5511cefad54e1a69530a4544070400d6bf16915f5d92c0"
+  },
+  "outputs": {
+    "checks.csv": "4ca7d1ec04ba9ac4ab81fbb35eb2bfa529bc4048090f877ec8022198fc3058e5",
+    "samples.csv": "2911d5ae0a680e3c01b9887f18af0f7549f29ceaee53c10243c02130608c5942"
+  },
+  "passed": 315,
+  "reversed_runs": 945,
+  "schema": "demiurge/oscillator-1/coupling"
+}

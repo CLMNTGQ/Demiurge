@@ -1,0 +1,5 @@
+# Secondary mass and link stiffness verification
+
+29 December 2026 · Engineering extension after the original guide passed. This protocol precedes the additional native runs. The center is the original level 3. Preserve the reference tables and [criteria](DESIGN.md).
+
+Cross secondary masses 0.30, 0.45 and 0.60 kg and link stiffnesses 70, 95 and 120 N/m with all 35 original level-3 configurations. Run 0.5, 0.25 and 0.125 ms steps plus a 0.0625 ms independent reference. Reverse the order of cases and steps within each setting. Verify the stored states, warnings, memory constraint and clocks. Keep the 0.001 mm limit on peak absolute differences across all 25 samples for the finest step against the reference and the two finest native steps against one another. Require the formatted central sample rows at all three steps and the scalar reference to agree byte for byte with the original level-3 rows. Keep this panel separate from the robot screen. No controller, asset or walking configuration is changed.
