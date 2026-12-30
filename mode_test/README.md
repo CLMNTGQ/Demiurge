@@ -1,6 +1,6 @@
 # Locked and mobile guide
 
-29 December 2026 · [Protocol](DESIGN.md) · [Interface decision](../ADR/0009-grounded-link.md) · [Manifest](results/manifest.json)
+29 December 2026 · [Protocol](DESIGN.md) · [Engineering note](../docs/engineering-log.md#locked-and-mobile-links) · [Manifest](results/manifest.json)
 
 **280 of 280 paths passed.** The locked link retains the local force of a spring and damper. Releasing it restores feedback from the second coordinate. The grid crosses seven primary configurations, five speeds, two threshold states and four link configurations.
 

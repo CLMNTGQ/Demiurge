@@ -1,6 +1,6 @@
 # Six forward walks still drift by more than 5 mm with the same early actions
 
-30 December 2026 · Cycle 23 engineering record · [Protocol](DESIGN.md) · [Decision](../ADR/0011-replay-early-policy-outputs.md) · [Manifest](results/manifest.json)
+30 December 2026 · Cycle 23 engineering record · [Protocol](DESIGN.md) · [Engineering note](../docs/engineering-log.md#early-policy-replay) · [Manifest](results/manifest.json)
 
 **Walking stays on hold.** In nine of 36 matched comparisons, changing the integration step only during the first 5 ms shifted the endpoint by more than 5 mm. Replaying the same first five policy actions on both walks brought three of those nine below the limit. **Six still exceeded it.** All six used the forward command. These violations can therefore occur without an early change of policy output.
 

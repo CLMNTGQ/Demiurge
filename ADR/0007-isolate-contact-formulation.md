@@ -1,15 +1,21 @@
-# 7. Keep alternative contact formulations separate from the reference
+# ADR-0007 · Keep a numerical reference and qualify variants in isolation
 
-28 December 2026 · Accepted for engineering · Elliptic replacement rejected
+Engineering · First recorded 28 December 2026 · Reviewed 30 December 2026
 
 ## Context
 
-Lateral drift appears even on [continuous rigid ground](../LATERAL-SEAM.md). A change in friction cone could alter both integration sensitivity and the physical response of compliant contact. Substituting it silently would break the interpretation of earlier trajectories.
+Changing force refresh or the friction cone alters the dynamics under test. Substituting a promising variant mid-run would invalidate comparisons with historical trajectories.
 
 ## Decision
 
-Keep the original pyramidal cone and the [guarded friction adapter](0003-friction-adapter.md) as the engineering reference. A candidate must use its own model from before settling onward, preserve its own clocks and replay checks, and report same-step differences from the reference. Never mix donor or comparison trajectories across contact formulations in the qualification count. Keep the alternative in a standalone runner with an explicit initial-option assertion. No simulator interface change.
+Keep the pyramidal cone, guarded DOF mapping and original force sampling as the engineering reference. Keep intermediate motor force refresh experimental. Run each candidate from settlement with its own model, clocks and replay checks. Change one factor at a time and never mix trajectories across formulations in a qualification count.
 
-## Consequences
+## Consequences and review
 
-The [elliptic candidate](../LOCAL14.md) passed 0/9. Archive the failure. No wider branch bank or study release. The next intervention isolates propagation of a single interval's perturbation at fixed subsequent step and live feedback, before any other contact parameter is changed.
+A candidate replaces the reference only after fixed-step replay, the complete independent settling screen and the intended branch checks pass. Preserve failed trials and require a new review for each reference change.
+
+## Evidence
+
+[Force timing](../REFRESH.md) · [Contact comparison](../LOCAL14.md) · [Release criteria](../REFRESH-DESIGN.md) · [Friction adapter](0003-friction-adapter.md)
+
+Original records · [ADR-0007](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0007-isolate-contact-formulation.md) · [ADR-0002](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0002-force-sampling.md)

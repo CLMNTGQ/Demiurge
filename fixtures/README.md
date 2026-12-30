@@ -1,6 +1,6 @@
 # Controlled oscillator verification
 
-29 December 2026 · [Protocol](DESIGN.md) · [Engineering decision](../ADR/0008-isolate-oscillator-fixtures.md) · [Runner](oscillator.py) · [Manifest](results/manifest.json)
+29 December 2026 · [Protocol](DESIGN.md) · [Engineering decision](../ADR/0005-guided-contact-fixtures.md) · [Runner](oscillator.py) · [Manifest](results/manifest.json)
 
 **All 140 mechanical cases pass the guide checks.** MuJoCo reproduces an independent integration of the horizontal oscillator across four levels of complexity. The largest displacement difference between the two finest native steps is 0.0000152 mm. The tolerance on this fixed panel is 0.001 mm. [Walking qualification](../nextstep.md) stays open.
 

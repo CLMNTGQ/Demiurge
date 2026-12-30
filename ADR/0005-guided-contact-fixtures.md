@@ -1,17 +1,21 @@
-# 5. Separate guided contact from walking qualification
+# ADR-0005 · Qualify guided mechanisms separately from walking
 
-28 December 2026 · Accepted for engineering · [Checks](../LADDER.md)
+Engineering · First recorded 28 December 2026 · Reviewed 30 December 2026
 
 ## Context
 
-The [walker](../CONTACT.md) changes its path under integration refinement. Replaying a full policy sequence across steps also changes stability. The existing prescribed-force plate bypasses the compressive contact. It cannot isolate how mass, joint compliance and contact affect the plate together.
+A prescribed force bypasses foot contact. A full walker couples contact, feedback and numerical sensitivity. Treating every bench result as robot evidence would obscure which mechanism passed.
 
 ## Decision
 
-Maintain two small, asset-free MuJoCo models in [ladder.py](../ladder.py). Both transmit force through a spherical foot. Level 1 has one guided mass. Level 2 distributes the same mass between a guided trunk and two sprung links with a foot. Run the initial impact and the [smooth ramp](../ramp.py) separately. Keep the existing walker, scenario schema, clocks, motor mapping and default configuration unchanged.
+Use guided contact fixtures to isolate loading and leg compliance. Use contact-free oscillators for comparison against known equations. Run the latter in a separate process to isolate the process-wide MuJoCo callback. Export versioned traces and evaluator-only parameters with checksums. Keep controller training outside these runners.
 
-Expose SI inputs in code and explicitly labelled engineering units in CSV. Keep true deformation, preparation, force and event times in evaluator files. A consuming study may pin the tables by content hash. No study imports, controller training or privileged features enter the simulator. The impact manifest records its parent, all input hashes needed to reproduce the fixture and the three output tables. The repository checksums also cover the ramp, tests and protocols.
+## Consequences and review
 
-## Consequences
+A pass applies only to the tested mechanism, grid and sample times. Neither bench releases robot trajectories. Revisit the boundary if a fixture acquires a walking controller or a consumer requests a new observation type.
 
-These fixtures let us reject explanations that require a moving policy or a particular joint configuration. They lack walking, horizontal slip and calibrated anatomy. Exact deterministic replay tests reproducibility. A walker release still requires all original qualification checks on the full robot. Neither bench changes those thresholds.
+## Evidence
+
+[Contact fixtures](../LADDER.md) · [Oscillator contract](../fixtures/DESIGN.md) · [Guide checks](../fixtures/README.md)
+
+Original records · [ADR-0005](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0005-guided-contact-fixtures.md) · [ADR-0008](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0008-isolate-oscillator-fixtures.md)

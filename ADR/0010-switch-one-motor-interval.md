@@ -1,17 +1,21 @@
-# 10. Separate the integration clock from the live control schedule
+# ADR-0010 · Keep controller clocks independent of physics refinement
 
-29 December 2026 · Accepted for engineering diagnostics · [Protocol](../propagation/DESIGN.md)
+Engineering · First recorded 29 December 2026 · Reviewed 30 December 2026
 
 ## Context
 
-A fixed-step walk changes both settlement and every subsequent integration interval. Replaying a single interval from a fixed state measures its immediate error. The propagation of that error through the live controller remains unknown.
+Counting integration steps as motor events or elapsed contact time would change control frequency and contact classification when the integration grid changes.
 
 ## Decision
 
-Use an isolated evaluator runner for `demiurge/interval-propagation-1`. Reproduce the archived native launch and clone it separately for each run. Switch the integration grid after one motor update for exactly 5 ms, then restore the native grid before processing the next delay and motor command. The plant and plate continue from their resulting states. Keep the 50 Hz policy, 200 Hz motor, force timing and delay stream intact. The original integrator stays unchanged.
+Hold the 50 Hz policy, 200 Hz motor loop, delay sequence and force sampling schedule fixed across physics grids. Use physical duration for hysteresis and onset. Record the integration schedule alongside the trace hash. Restrict mixed-grid paths and actuator diagnostics to the evaluator.
 
-Index the entire force trace on integer 0.3125 ms units by repeating each 0.625 ms sample twice. Keep the original duration-based hysteresis and earliest onset. Report a sustained contact at intermediate times only after 10 ms of qualifying load. Never use a mixed-grid sample count as elapsed time.
+## Consequences and review
 
-## Consequences
+Refinement can then isolate numerical effects while preserving the control schedule. Revalidate clock alignment, delay and native trace replay whenever the integrator or event sampler changes.
 
-The native and full alternate controls have fixed grids and can be compared against archived trace hashes. A switched path needs its step schedule as well as a hash. The exported shifts, times, actuator diagnostics and provenance are evaluator data only. This interface cannot release walks or supply observations to either research policy.
+## Evidence
+
+[Single-interval protocol](../propagation/DESIGN.md) · [Propagation checks](../propagation/README.md) · [Early policy replay](../prefix23/README.md)
+
+Original records · [ADR-0010](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0010-switch-one-motor-interval.md)

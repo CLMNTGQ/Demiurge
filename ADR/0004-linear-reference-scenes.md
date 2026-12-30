@@ -1,17 +1,21 @@
-# 4. Explicit linear reference scenes
+# ADR-0004 · Version the linear surface contract
 
-28 December 2026 · Engineering contract · [Runner](../scenario.py) · [Example](../scenarios/linear.yaml)
+Engineering · First recorded 28 December 2026 · Reviewed 30 December 2026
 
 ## Context
 
-The [environment](../environment.yaml) requires linear guides at 900 and 1,500 N/m. Disabling both optional terms in the original articulated scene leaves 1,100 N/m. The Maxwell coefficient of 900 N/m has its own internal state. Relabelling either response would misidentify the material.
+Disabling the optional terms leaves a 1,100 N/m spring. Reinterpreting it as a 900 or 1,500 N/m reference would conflate a static spring with the memory element.
 
 ## Decision
 
-Keep version 1 valid. Version 2 adds an alternative surface containing only `rigid: false` and an integer `linear_stiffness_N_m` of 900 or 1500. Compile a separate MuJoCo model per material. Set the compression joint stiffness before reset, which updates the model constants before settling. Disable material memory, the extra spring and preparation. Keep mass, damping, contact parameters and stroke limits. The linear law describes the spring within its stroke. Damping, contacts and the travel limits still affect motion.
+Keep the first scenario schema readable. Version 2 represents an explicit linear spring by its stiffness in N/m. Compile each material separately before settlement and disable memory, the threshold spring and preparation for this reference. Preserve mass, damping, contact settings, stroke and controller clocks.
 
-Preserve controller inputs and the 50 and 200 Hz clocks. Keep configuration and raw state in the evaluator. Neither the new schema nor any local contact intervention changes the default walking model.
+## Consequences and review
 
-## Consequences
+The declared slope applies inside the stroke. Dynamic movement still depends on contact and damping. Review compatibility and static force checks before extending the set of laws or changing schema semantics.
 
-The [checks](../CONTACT.md) distinguish the slopes at fixed compression. Static force agreement cannot qualify a dynamic walk. Retain the original screen and verify that each motion actually loads its material. No input release.
+## Evidence
+
+[Schema](../SCENARIOS.md) · [Linear example](../scenarios/linear.yaml) · [Force checks](../CONTACT.md)
+
+Original records · [ADR-0004](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0004-linear-reference-scenes.md)

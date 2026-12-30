@@ -1,23 +1,21 @@
-# 0003. Isolate the friction correction in a guarded motor adapter
+# ADR-0003 · Isolate the friction correction behind an explicit adapter
 
-Recorded 27 December 2026 · [Implementation reviewed](https://github.com/CLMNTGQ/Demiurge/commit/942d4ecf9f9c2b094932aaeabd59d75d23fe5cdc)
-
-## Status
-
-Accepted for engineering comparisons. The reference controller remains reproducible. Downstream use is on hold.
+Engineering · First recorded 27 December 2026 · Reviewed 30 December 2026
 
 ## Context
 
-On the floating-base robot, the base occupies six velocity coordinates. The pinned BAM update looks up friction rows by joint ID. The row labels refer to velocity coordinates, so a valid integer can silently identify the wrong hinge. Changing the installed package in place would also alter historical replay. A constant offset would depend on this specific joint layout.
+BAM indexes friction by joint ID, but the constrained coordinates use velocity indices. A hard-coded offset depends on the robot layout. Patching the installed controller in place would change historical replay.
 
 ## Decision
 
-Keep the original controller and the [DOF adapter](../friction_index.py) side by side. Require an explicit `friction_index` of `legacy` or `dof` in the [scenario](../scenario.py). Preserve the choice in the manifest. Compare runs with the same mapping and force schedule unless that factor is the intervention.
+Retain the legacy controller alongside a guarded adapter that resolves each actuator through MuJoCo DOF addresses. Require an explicit legacy or DOF selection in the scenario and record it in the manifest. Restore the original mapping after each call, including failure paths. Keep force sampling independent.
 
-The adapter checks the pinned update's selector pattern and verifies the actuator mapping against `jnt_dofadr`. It substitutes the DOF indices only for that update and restores the joint indices even on failure. The cached position, velocity and control mappings stay intact. Independently project the DOF friction rows through the transposed constraint Jacobian and check the resulting motor budget and damping. Run with Python assertions enabled. Retain the sampling decision in [ADR-0002](0002-force-sampling.md).
+## Consequences and review
 
-## Consequences
+The original runs remain reproducible. Compare like mappings unless the mapping itself is under test. Recheck the selector and the independent torque projection after any controller or joint-layout change. Fail on mismatch.
 
-The [archived torque checks](../results/friction_loads.csv) show zero maximum discrepancy for both projection and budget. This establishes the indexing check for these trials. The [crossing checks](../REFRESH.md) still fail on some starts. Preserve historical banks under their original mapping. A BAM update, different joint layout or changed selector requires another review and a fresh projection check before reuse. Never substitute legacy output silently.
+## Evidence
 
-[Original decision](0001-simulator-boundary.md) · [Audit and reproduction](../FRICTION-INDEX.md) · [Independent Jacobian and mapping tests](../test_motor_sync.py) · [Scenario tests](../test_scenario.py)
+[Friction audit](../FRICTION-INDEX.md) · [Adapter](../friction_index.py) · [Projection tests](../test_motor_sync.py)
+
+Original records · [ADR-0003](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0003-friction-adapter.md)

@@ -1,17 +1,21 @@
-# 6. Separate settled observations, moving observations and contact metadata
+# ADR-0006 · Separate sensor views from settled state and contact labels
 
-28 December 2026 · Accepted for engineering · [Tables](../BODY.md) · [Design](../BODY-DESIGN.md)
+Engineering · First recorded 28 December 2026 · Reviewed 30 December 2026
 
 ## Context
 
-The earlier grid associated one reference surface with each payload. The time before first contact is also a potential source of information. Cutting each trajectory at its own contact instant would reveal evaluator state through its length.
+Truncating each record at its own contact time can reveal the hidden surface through sequence length. Mixing settled posture with moving measurements also changes the information available at launch.
 
 ## Decision
 
-Use a common rigid reference across the three engineering loads. Publish the observation export as `demiurge/body-observations-1` with three distinct views. Keep the 20-channel post-tick trace separate from the settled posture and the metadata table. The sensor order is three angular rates, three accelerations and fourteen relative joint positions. Use the same post-command cutoff for every trajectory within a comparison. Check that cutoff against both surfaces independently.
+Export settled posture, post-command sensors and evaluator metadata separately. Use a common rigid reference and a fixed post-command cutoff checked on both surfaces. A consumer may receive only its authorized sensor slice and known command. Keep labels, contact times, position and join keys with the evaluator.
 
-The assembler joins the files using seed, reference load, requested command, physics step and sample index where applicable. These are engineering tables with explicit labels. Pass only the permitted sensor slice and known command to a downstream calculation. Keep timing, contact, position, hidden labels and reset keys inside the evaluator. The diagnostic at tick zero has no access to the first policy choice. Downstream studies must review their input contract before any use of this view.
+## Consequences and review
 
-## Consequences
+Timing and sensor order are part of the interface. Check the visibility of the first command and the cutoff before changing either. Reproducible engineering tables remain subject to the walking hold.
 
-The [manifest](../results/body/manifest.json) pins inputs, assets, outputs and clocks. The studies can reproduce a calculation from files without importing this simulator. Verified replay on exposed starts permits development diagnostics only. The existing walking scenarios, sensors and qualification criteria are unchanged.
+## Evidence
+
+[Observation design](../BODY-DESIGN.md) · [Export checks](../BODY.md) · [Manifest](../results/body/manifest.json)
+
+Original records · [ADR-0006](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0006-body-observations.md)
