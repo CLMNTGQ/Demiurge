@@ -1,6 +1,6 @@
-# ADR-0001 · Keep one simulator and two independent studies
+# ADR-01 · Keep one simulator and two independent studies
 
-Engineering · First recorded 26 December 2026 · Reviewed 30 December 2026
+Engineering · 26 December 2026
 
 ## Context
 
@@ -17,5 +17,3 @@ Each study can replay its own evidence independently. A change to a public obser
 ## Evidence
 
 [Scenario contract](../SCENARIOS.md) · [Qualification plan](../nextstep.md) · [Access tests](../test_scenario.py)
-
-Original records · [ADR-0001](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0001-simulator-boundary.md)

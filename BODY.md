@@ -1,6 +1,6 @@
 # MicroDuck observations on a common rigid reference
 
-28 December 2026 · [Export design](BODY-DESIGN.md) · [Displacement design](REFERENCE-DESIGN.md) · [Interface](ADR/0006-body-observations.md)
+28 December 2026 · [Export design](BODY-DESIGN.md) · [Displacement design](REFERENCE-DESIGN.md) · [Interface](ADR/05-body-observations.md)
 
 **A full 400 ms observation window precedes test-plate contact for both commands.** Command 5 turns on the approach throughout. Command 2 first reaches the plate between 425 and 445 ms. All measurements include ordinary support on the approach floor. These are engineering references on the three previously exposed starts.
 

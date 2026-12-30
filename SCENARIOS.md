@@ -1,6 +1,6 @@
 # Run and inspect paired MicroDuck trajectories
 
-26 December 2026 · Engineering only · [Simulator contract](ADR/0001-simulator-boundary.md) · [Scenario](scenarios/crossing.yaml) · [Runner](scenario.py) · [Comparison](compare_runs.py)
+26 December 2026 · Engineering only · [Simulator contract](ADR/01-simulator-boundary.md) · [Scenario](scenarios/crossing.yaml) · [Runner](scenario.py) · [Comparison](compare_runs.py)
 
 ## Reproduce the example
 
@@ -58,7 +58,7 @@ To replay the earlier controller, create a separate copy of the scenario with `f
 
 ## Linear reference scenes · 28 December 2026
 
-[Version 2](ADR/0004-linear-reference-scenes.md) adds an explicit linear spring. The [example](scenarios/linear.yaml) compares 900 and 1,500 N/m against the original 1,100 N/m guide with both optional terms disabled. The original schema stays valid. For the engineering tests run the following after setup, with `assets` pointing to the verified asset directory.
+[Version 2](ADR/03-linear-reference-scenes.md) adds an explicit linear spring. The [example](scenarios/linear.yaml) compares 900 and 1,500 N/m against the original 1,100 N/m guide with both optional terms disabled. The original schema stays valid. For the engineering tests run the following after setup, with `assets` pointing to the verified asset directory.
 
 ```bash
 work=$(mktemp -d)

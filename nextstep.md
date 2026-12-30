@@ -13,7 +13,7 @@
 
 - [x] Replayed fixed-motor intervals and logged coupled loads, slip and velocity. Verified exact replay, including the original native hashes.
 - [x] Compared both motor schedules and the adjacent window in 108 full walks. All six conditions failed the nine-case screen.
-- [x] Added the [linear references](ADR/0004-linear-reference-scenes.md) and tested force and clocks. All three slopes still fail endpoint drift on the first start.
+- [x] Added the [linear references](ADR/03-linear-reference-scenes.md) and tested force and clocks. All three slopes still fail endpoint drift on the first start.
 - [x] Checked [source excitation](EXCITATION-DESIGN.md) across the three starts. Command 5 is a no-contact control. Command 2 carries a material difference with unstable endpoints.
 - [x] Logged [full gait curves](PHASE-DESIGN.md) at 50 Hz. The largest drift before the first possible plate contact is 3.411 mm. Eleven pairs exceed 5 mm at least once and nine finish above it.
 - [x] [Crossed approaches and subsequent step sizes](RESTART.md). All 36 native hashes match. At fixed approach, 0/36 pairs exceed 5 mm at the second support comparison and 13/36 do at the endpoint. At fixed continuation step the corresponding counts are 8/36 and 19/36.
@@ -26,7 +26,7 @@
 - [x] [Exported the common rigid reference](BODY.md) with a separate reset reading. No reference load pair gives a consistently resolved floor-effect change across all starts.
 - [x] [Compared the uninterrupted floor to the seam](LATERAL-SEAM.md) with both plates and three exposed starts. The 5 mm discrepancy can precede the leading foot reaching the boundary.
 - [x] [Replayed 232 matched windows](LOCAL14.md) on commands 2, 5 and 6. The first interval has the same discrepancy across commands. The turn never touches the target and stays within 0.20 mm of the other endpoint.
-- [x] [Rejected the elliptic cone](ADR/0007-isolate-contact-formulation.md) after 0/9 passes at the original steps. No default change.
+- [x] [Rejected the elliptic cone](ADR/06-isolate-contact-formulation.md) after 0/9 passes at the original steps. No default change.
 
 ## Cycle 22 · propagation from one motor interval
 

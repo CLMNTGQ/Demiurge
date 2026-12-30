@@ -1,6 +1,6 @@
-# ADR-0005 · Qualify guided mechanisms separately from walking
+# ADR-04 · Qualify guided mechanisms separately from walking
 
-Engineering · First recorded 28 December 2026 · Reviewed 30 December 2026
+Engineering · 28 December 2026
 
 ## Context
 
@@ -17,5 +17,3 @@ A pass applies only to the tested mechanism, grid and sample times. Neither benc
 ## Evidence
 
 [Contact fixtures](../LADDER.md) · [Oscillator contract](../fixtures/DESIGN.md) · [Guide checks](../fixtures/README.md)
-
-Original records · [ADR-0005](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0005-guided-contact-fixtures.md) · [ADR-0008](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0008-isolate-oscillator-fixtures.md)

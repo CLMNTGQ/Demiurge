@@ -44,7 +44,7 @@ The separate signed comparison subtracts slow from fast forward travel at each r
 
 ## Can each reference motion observe the plate?
 
-The [versioned scene](ADR/0004-linear-reference-scenes.md) passed 18 [static checks](results/phases/linear_forces.csv). At 5 mm compression, the 900, 1,100 and 1,500 N/m guides exert 4.5, 5.5 and 7.5 N in magnitude. At 67.5 g the six [clock and replay checks](results/phases/linear_clocks.csv) pass but the endpoint drifts are 8.265, 6.575 and 6.779 mm respectively.
+The [versioned scene](ADR/03-linear-reference-scenes.md) passed 18 [static checks](results/phases/linear_forces.csv). At 5 mm compression, the 900, 1,100 and 1,500 N/m guides exert 4.5, 5.5 and 7.5 N in magnitude. At 67.5 g the six [clock and replay checks](results/phases/linear_clocks.csv) pass but the endpoint drifts are 8.265, 6.575 and 6.779 mm respectively.
 
 The [separate excitation check](EXCITATION-DESIGN.md) uses original force sampling and three reference masses only. Each mass is paired with its own guide or rigid reference and with fast and slow supports at 7.9 mm. Repeating at two steps gives 54 walks per command over three starts. The 18 sensor comparisons per command pair the fast and slow traces within start, mass and resolution.
 

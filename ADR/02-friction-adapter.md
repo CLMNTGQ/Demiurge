@@ -1,6 +1,6 @@
-# ADR-0003 · Isolate the friction correction behind an explicit adapter
+# ADR-02 · Isolate the friction correction behind an explicit adapter
 
-Engineering · First recorded 27 December 2026 · Reviewed 30 December 2026
+Engineering · 27 December 2026
 
 ## Context
 
@@ -17,5 +17,3 @@ The original runs remain reproducible. Compare like mappings unless the mapping 
 ## Evidence
 
 [Friction audit](../FRICTION-INDEX.md) · [Adapter](../friction_index.py) · [Projection tests](../test_motor_sync.py)
-
-Original records · [ADR-0003](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0003-friction-adapter.md)

@@ -1,6 +1,6 @@
 # More consistent footfalls still leave endpoint errors
 
-27 December 2026 · [Three-start protocol](REFRESH-DESIGN.md) · [Engineering decision](ADR/0007-isolate-contact-formulation.md) · [Motor interval measurements](INTERVAL.md)
+27 December 2026 · [Three-start protocol](REFRESH-DESIGN.md) · [Engineering decision](ADR/06-isolate-contact-formulation.md) · [Motor interval measurements](INTERVAL.md)
 
 **Do not release the corrected trajectories for learning or model comparison.** Refreshing the motor loads passes the full screen in five of nine start and surface combinations. The original timing passes two. Refreshing achieves matching support order and onset differences of at most 20 ms throughout. Four endpoints still exceed 5 mm. The three starts are engineering perturbations, with each start repeated on all three surfaces.
 

@@ -1,6 +1,6 @@
 # When does the second spring engage?
 
-28 December 2026 · [Engineering decision](ADR/0005-guided-contact-fixtures.md) · [Impact protocol](LADDER-DESIGN.md) · [Ramp protocol](RAMP-DESIGN.md)
+28 December 2026 · [Engineering decision](ADR/04-guided-contact-fixtures.md) · [Impact protocol](LADDER-DESIGN.md) · [Ramp protocol](RAMP-DESIGN.md)
 
 **An impact engages the spring at every tested mass. A slow ramp separates the loads.** Both guided fixtures cross the 7.9 mm gap under the 95 g ramp on the relaxing plate, but only after 4.15 s. The effect of switching the extra spring on or off remains below 0.5 mm at all three ramp readings. These are engineering checks on reduced MuJoCo models. The [walking release](nextstep.md) stays on hold.
 

@@ -1,6 +1,6 @@
 # A single 5 ms integration change can move the endpoint by 22 mm
 
-29 December 2026 · Cycle 22 engineering evidence · [Protocol](DESIGN.md) · [Clock decision](../ADR/0010-switch-one-motor-interval.md) · [Manifest](results/manifest.json)
+29 December 2026 · Cycle 22 engineering evidence · [Protocol](DESIGN.md) · [Clock decision](../ADR/07-switch-one-motor-interval.md) · [Manifest](results/manifest.json)
 
 **Walking remains on hold.** In 58 of 756 branches the final XY displacement differed by more than 5 mm after changing the integration grid for only one motor interval. All perturbations ended by 405 ms. The earliest target touch was at 431.875 ms. The perturbation therefore starts on the approach. Subsequent contacts and live feedback can still affect its propagation.
 

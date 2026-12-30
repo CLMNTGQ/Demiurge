@@ -10,6 +10,6 @@ Keep evaluator data separate from sensor packets. Avoid a runtime dependency on 
 
 Follow the [qualification plan](nextstep.md). Démiurge remains solely the advanced MuJoCo simulator shared by both studies. Resolve numerical uncertainty before releasing trajectories. Keep failures visible and qualify scenarios independently of downstream scores.
 
-## Decision records · 30 December 2026
+## Decision records
 
-Follow the [recording rules](CONTRIBUTING.md). Reserve ADR for consequential choices with a durable effect on architecture, evidence or permission to proceed. Update an existing decision when its scope already covers the change. Put experiments and outcomes in [the notes](docs/engineering-log.md) or the relevant study journal. Keep proposals in [the plan](nextstep.md). A research cycle does not require a new decision record. Preserve earlier evidence and retired numbers.
+Follow the [recording rules](CONTRIBUTING.md). Reserve ADR for consequential choices with a durable effect on architecture, evidence or permission to proceed. Update an existing decision when its scope already covers the change. Put experiments and outcomes in [the notes](docs/engineering-log.md) or the relevant study journal. Keep proposals in [the plan](nextstep.md). A research cycle does not require a new decision record. Keep the evidence. Number each register consecutively from `01` and update filenames, headings, indexes and links together.

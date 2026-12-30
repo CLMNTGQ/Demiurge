@@ -1,6 +1,6 @@
-# ADR-0006 · Separate sensor views from settled state and contact labels
+# ADR-05 · Separate sensor views from settled state and contact labels
 
-Engineering · First recorded 28 December 2026 · Reviewed 30 December 2026
+Engineering · 28 December 2026
 
 ## Context
 
@@ -17,5 +17,3 @@ Timing and sensor order are part of the interface. Check the visibility of the f
 ## Evidence
 
 [Observation design](../BODY-DESIGN.md) · [Export checks](../BODY.md) · [Manifest](../results/body/manifest.json)
-
-Original records · [ADR-0006](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0006-body-observations.md)

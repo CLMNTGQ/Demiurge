@@ -45,6 +45,6 @@ The independent 2.5 / 1.25 ms screen changes only the cone formulation during se
 
 Counts overlap. Relative to the archived controller at the same step, the candidate changes endpoints by 2.396–37.312 mm. The fast minus slow forward contrast preserves sign and exceeds its own step change on two starts out of three, versus none for the original. This partial result cannot override failure of the walking screen. The two formulations can differ in compliant contact as well as sliding behavior.
 
-[Decision](ADR/0007-isolate-contact-formulation.md) · [Source](cone_check.py) · [Walks](results/cone/trials.csv) · [Events](results/cone/events.csv) · [Gate rows](results/cone/gates.csv) · [Signed contrasts](results/cone/effects.csv)
+[Decision](ADR/06-isolate-contact-formulation.md) · [Source](cone_check.py) · [Walks](results/cone/trials.csv) · [Events](results/cone/events.csv) · [Gate rows](results/cone/gates.csv) · [Signed contrasts](results/cone/effects.csv)
 
 Run `bash verify_local14.sh "$ASSETS"` from the repository root with the [pinned environment](BENCH.md). It checks the [tests](test_local14.py), regenerates the seven tables and compares them byte for byte. The continuous test has a [separate replay](verify_lateral_seam.sh).

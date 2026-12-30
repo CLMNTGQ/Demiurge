@@ -1,6 +1,6 @@
-# ADR-0010 · Keep controller clocks independent of physics refinement
+# ADR-07 · Keep controller clocks independent of physics refinement
 
-Engineering · First recorded 29 December 2026 · Reviewed 30 December 2026
+Engineering · 29 December 2026
 
 ## Context
 
@@ -17,5 +17,3 @@ Refinement can then isolate numerical effects while preserving the control sched
 ## Evidence
 
 [Single-interval protocol](../propagation/DESIGN.md) · [Propagation checks](../propagation/README.md) · [Early policy replay](../prefix23/README.md)
-
-Original records · [ADR-0010](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0010-switch-one-motor-interval.md)

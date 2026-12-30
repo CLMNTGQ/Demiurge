@@ -1,6 +1,6 @@
-# ADR-NNNN · State the choice in one sentence
+# ADR-NN · State the choice in one sentence
 
-Scope and status · Date recorded · Last review
+Scope and status · Decision date
 
 ## Context
 
@@ -16,4 +16,4 @@ What changes for future work? Which observation or compatibility change would ju
 
 ## Evidence
 
-Link the protocol, checks and results. Link any earlier decision in both directions. Keep experiment settings and detailed outcomes in their own records.
+Link the protocol, checks and results. Link related decisions by their current IDs. Keep experiment settings and detailed outcomes in their own records.

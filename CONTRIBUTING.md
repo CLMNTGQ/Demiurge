@@ -8,7 +8,7 @@
 
 ## When a decision changes
 
-1. Search the register and [history](docs/decision-history.md) first. Extend an existing rule when the new evidence leaves the choice intact. Cite a shared rule at its owner and keep the local checks here.
-2. For a new decision use the register template. State the competing alternative, scope, consequence and reopening condition. Link the evidence and preserve the original date and limitations.
-3. Allocate a unique number above the highest number ever assigned in that register, including retired entries. Update the index. Link replacements in both directions using immutable source links when retiring a file.
+1. Check the current register first. Extend an existing rule when the new evidence leaves the choice intact. Cite a shared rule at its owner and keep the local checks here.
+2. For a new decision use the register template. State the competing alternative, scope, consequence and reopening condition. Link the evidence and state the date and limitations.
+3. Start each register at `01` and use consecutive numbers without gaps. Match the file prefix, heading and index entry. For example, `01-example.md` has the ID `ADR-01` in the ADR register.
 4. Check local and companion links and any affected documentation checksums. Preserve original score tables, protocols, exposure ledgers and release holds.

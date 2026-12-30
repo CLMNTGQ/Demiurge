@@ -1,6 +1,6 @@
-# ADR-0004 · Version the linear surface contract
+# ADR-03 · Version the linear surface contract
 
-Engineering · First recorded 28 December 2026 · Reviewed 30 December 2026
+Engineering · 28 December 2026
 
 ## Context
 
@@ -17,5 +17,3 @@ The declared slope applies inside the stroke. Dynamic movement still depends on 
 ## Evidence
 
 [Schema](../SCENARIOS.md) · [Linear example](../scenarios/linear.yaml) · [Force checks](../CONTACT.md)
-
-Original records · [ADR-0004](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0004-linear-reference-scenes.md)

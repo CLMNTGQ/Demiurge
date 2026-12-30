@@ -1,6 +1,6 @@
-# ADR-0007 · Keep a numerical reference and qualify variants in isolation
+# ADR-06 · Keep a numerical reference and qualify variants in isolation
 
-Engineering · First recorded 28 December 2026 · Reviewed 30 December 2026
+Engineering · 28 December 2026
 
 ## Context
 
@@ -16,6 +16,4 @@ A candidate replaces the reference only after fixed-step replay, the complete in
 
 ## Evidence
 
-[Force timing](../REFRESH.md) · [Contact comparison](../LOCAL14.md) · [Release criteria](../REFRESH-DESIGN.md) · [Friction adapter](0003-friction-adapter.md)
-
-Original records · [ADR-0007](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0007-isolate-contact-formulation.md) · [ADR-0002](https://github.com/CLMNTGQ/Demiurge/blob/516cffed11cced003351ce6dc65c85ff83c83a1d/ADR/0002-force-sampling.md)
+[Force timing](../REFRESH.md) · [Contact comparison](../LOCAL14.md) · [Release criteria](../REFRESH-DESIGN.md) · [Friction adapter](02-friction-adapter.md)
