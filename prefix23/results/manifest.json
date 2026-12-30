@@ -1,0 +1,78 @@
+{
+  "access": "evaluator only",
+  "arms": [
+    "native",
+    "copy",
+    "live",
+    "prefix"
+  ],
+  "assets": {
+    "bam.tar.gz": "46fb7ecf4b4fe254f24b6bd6cc886b698739a2ac35f07192c0dbd22355185bf6",
+    "microduck_rl.tar.gz": "328f43d26fb426e97a81d6445f0582adb652260d1f0c0503830be99706f83a0b",
+    "velstand.onnx": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a"
+  },
+  "baseline": "9fa3f3936d46c455c6e6b1a3af5bc3e4a98a69e9",
+  "baseline_schema": "demiurge/interval-propagation-1",
+  "clocks": {
+    "end_ms": 2400,
+    "motor_hz": 200,
+    "policy_hz": 50,
+    "steps_ms": [
+      0.625,
+      0.3125
+    ]
+  },
+  "commands": [
+    2,
+    5,
+    6
+  ],
+  "counts": {
+    "observations": 288,
+    "paths": 144,
+    "quartets": 36
+  },
+  "delay": "seeded at reset, retained through settlement, lag in 3..6 motor updates",
+  "displacement": "switched minus native with matching policy schedule in launch frame, mm",
+  "inputs": {
+    "prefix23/DESIGN.md": "925cb5d0dd4916d5f46fd5be6de40b19949fdd133023b50991a5850dbce3ee37",
+    "prefix23/replay.py": "9051b0aa7d840e5289bc4093f15248a739eb1e0ac3290c58e0b0a41e8811d624",
+    "prefix23/summarize.py": "03724ed767bb7d5981393feb2ca59e78e5954a8873a6a0ea27938ac8ce1daaaf",
+    "propagation/results/manifest.json": "21651b7558e37712f142e8bd447ba046eefa7abb228d4e389cad2fc9b773b8e5",
+    "propagation/results/paths_2.csv": "e0cbe8dbb6840b8f7f914552f8841427b34f270179ae0e7b507d980729bcfcb6",
+    "propagation/results/paths_5.csv": "a0517e986481b594b5aa0cea63bf43b7197bb04c97eba155c529afcfc4686329",
+    "propagation/results/paths_6.csv": "b549b875818342f3eea9e13f25a7e66cb6c871cb230496da245f648caa067af8",
+    "propagation/walk.py": "28a6d8d7aea7f30b41d2dbbea3f4a01a2bb0b22e73d79e91550fe099cdfbaf73",
+    "results/local14/paths.csv": "ddef6f376c7e066c7265914cec40a65bb66c7ed3dd8175481eabe2ff7f05bd14"
+  },
+  "lineage": "same settled launch in each matched quartet, exposed starts only",
+  "outputs": {
+    "paired.csv": "c4f0cca972a17b64fef0252046f71a06a6e986caac3415a1a081a64384e2ac65",
+    "paths.csv": "eed2727f950637a65092aabf9af16c6b6fc5ec18a0fa29c413a68373869602e7",
+    "plate_shifts.csv": "ce8f72dec7ad1802538ea00f26ff2b9381cbfa28ded1cfebb236803b3b184839",
+    "samples.csv": "963b0856cdb95eb0477d010cba0973bc727d8273a794624c611de7cb80a8fb43",
+    "summary.csv": "ce4c79f59bf8b13c1683129fec14ef49122c95d3da22234125c295434d964792"
+  },
+  "payload_g": 67.5,
+  "plates_tau_s": {
+    "fast": 0.08,
+    "slow": 0.8
+  },
+  "post_hoc": "plate_shifts.csv uses fast minus slow forward displacement at 2400 ms",
+  "prefix_times_ms": [
+    0,
+    20,
+    40,
+    60,
+    80
+  ],
+  "resume_ms": 100,
+  "schema": "demiurge/early-feedback-1",
+  "signals": "20 components at 50 Hz from each branch, no public observations exported",
+  "starts": [
+    20261222,
+    62027101,
+    62027102
+  ],
+  "switch": "live and prefix use the other grid on [0,5) ms only"
+}

@@ -1,4 +1,4 @@
-# Démiurge engineering next steps · 29 December 2026
+# Démiurge engineering next steps · 30 December 2026
 
 **Walking release on hold.** The [alternative contact model](LOCAL14.md) and [10 ms refinement](CONTACT.md) both fail the original walking criteria. All starts remain exposed. Dates are conditional review points.
 
@@ -33,10 +33,15 @@
 - [x] [Switch one integration interval](propagation/README.md) at each of 21 fixed times through 400 ms. Native hashes match 36/36. The change alone is sufficient for 58/756 endpoints to exceed 5 mm. All 12 forward native paths have at least one failure. The no-touch turn stays below 0.5 mm. Keep all three starts exposed. The multiple-interval fallback is unnecessary.
 - [x] Recheck the [original qualification](REFRESH.md) separately, including rigid ground, fresh settlement and reversed forks. The three archived tables reproduce. The 2/9 original and 5/9 refreshed results remain on hold.
 
-## 2 January 2027 · isolate amplification before proposing a repair
+## Cycle 23 · early policy feedback
 
-- [ ] For all three starts and both plates, repeat the launch-only switch on commands 2, 5 and 6 in both directions. Compare live control with a short replay of the matching native policy commands for the first 100 ms. Keep the motor feedback, lag sequence and physics live. Resume normal policy updates with the replayed action history. Include unperturbed replay and an identical launch. Abort on failed hash controls or a fall. The [full playback failure](FEEDBACK12.md) makes a long open-loop replay unsuitable.
-- [ ] Check whether growth through 100 and 400 ms persists with the early commands fixed. Preserve onset, signed XY, torque and velocity, then compare the paired effect on the 2,400 ms endpoint. Persistence would rule out early policy changes as a necessary cause for those paths. This diagnostic cannot by itself justify a parameter change.
+- [x] [Replayed five native policy actions](prefix23/README.md) on both grids in all 36 launch comparisons. Six of nine violations persisted, three resolved and none appeared. The motor torques first changed at 5 ms despite matching policy actions for 100 ms. The largest playback gap grew from 0.046 mm at 100 ms to 0.568 mm at 400 ms and 13.727 mm at 2,400 ms. These are separate maxima.
+- [x] [Checked the plate contrast after the main analysis](prefix23/results/plate_shifts.csv). A signed forward contrast moved by as much as 10.061 mm under playback. Neither study receives walking data.
+
+## 2 January 2027 · proposed motor diagnostic
+
+- [ ] Before simulation, freeze a test of whether changes in commanded torque before 100 ms are necessary for the six remaining violations. Reuse all 36 quartets, the same native policy actions and the same 5 ms launch switch. Add paired native and switched branches receiving the same 20 native torque commands. Update the previous-torque state with the delivered command. Keep friction, damping, contact, delay and clock updates live. Resume autonomous control at 100 ms. This artificial intervention isolates the torque command channel only.
+- [ ] Require exact unperturbed replay, matching prior traces, correct clocks and no falls. Stop interpretation on a failure. Report the same paired counts, new violations, intermediate shifts and both support times. A persistent violation rules out early torque changes as necessary on that path. A recovery alone cannot qualify a walk. Keep [full playback](FEEDBACK12.md) excluded.
 
 ## Conditional qualification of a revised candidate
 

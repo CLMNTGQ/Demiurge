@@ -11,4 +11,4 @@ Separate the physical effects of foot contact and floor recovery from numerical 
 
 ## Current status
 
-All 280 [guided cases](mode_test/README.md) pass numerical checks. **Walking remains unqualified.** Changing the integration step for [one 5 ms interval](propagation/README.md) shifted the endpoint by up to 22.17 mm.
+All 280 [guided cases](mode_test/README.md) pass numerical checks. **Walking remains unqualified.** Changing the integration step for [one 5 ms interval](propagation/README.md) shifted the endpoint by up to 22.17 mm. With the change confined to launch and [the first five actions held equal](prefix23/README.md), six forward walks still drifted by more than 5 mm.
